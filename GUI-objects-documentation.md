@@ -4,23 +4,23 @@ Kristin Zhang
 
 Section 1: Redux in one minute
 
-- Redux is like a central processor of the information. It has a single store, that keeps the state of literally all the information you need for the app, like the information of the sound modules, page layouts, etc. The advantage is that you there is only a single source of truth, that everything else just renders from the information provided by the store but not having local controls. Of course, the updates of information are also done in the store (so we don’t need a thousand of “event handlers” function). Reducers are the method that help us updating the store: it takes in (old state, action) and output new state. 
+- Redux is like a central processor of the information. It has a single store, that keeps the state of literally all the information you need for the app, like the information of the sound modules, page layouts, etc. The advantage is that there is only a single source of truth, and everything else just renders from the information provided by the store but not having local controls. Of course, the updates of information are also done in the store (so we don’t need a thousand “event handler” functions). Reducers are the method that help us update the store: it takes in (old state, action) and outputs a new state. 
 
 - To be specific, there are only three functions that we actually use and relate to the store: 
     - Store.getState
         - Get the current state and you can use all the information in it.
     - Store.dispatch
-        - The most frequently used function: it dispatches an action that goes into Reducer, and Reducer will output new state from old state and action. Each time you drag the slider, or input some text, or add a new block, you are calling dispatch function to change the state. 
+        - The most frequently used function: it dispatches an action that goes into Reducer, and Reducer will output new state from old state and action. Each time you drag the slider, or input some text, or add a new block, you are calling dispatch to change the state. 
     - Store.subscribe
         - Render function that refreshed with the update. Usually it’s only going to be used only once in the code (index.js), so don’t worry too much. 
 
 - combineReducers
-    - Reducers can be combined to produce a higher level store! I am writing the GUI of all the sound modules (which I call “blocks” here) so I have a store that keeps the information of blocks, while other developers are writing the webpages that have store that keeps information of pages. To unite all these into an app and keeps track of all states, simply call combineReducers can give a store that has information on both sides. 
+    - Reducers can be combined to produce a higher level store! I am writing the GUI of all the sound modules (which I call “blocks” here) so I have a store that keeps the information of blocks, while other developers are writing the webpages that have store that keeps information of pages. To unite all these into an app and keeps track of all states, simply call combineReducers to give a store that has information on both sides. 
 
 
 Section 2: My Redux State (important!)
 
-- reducer blocks (in /reducer/blocks.js) contains a state of all the informations of blocks.
+- reducer blocks (in /reducer/blocks.js) contains the state of all the information on blocks.
     - {bs, nextBlockId, nextStateId, nowIn, nowOut} are the five elements in this state. 
     - bs: a list of all the blocks. Each block is represented as an object. Fields like id are common to all types of block, but other informations are specific to the type of block, like frequency of signalGen, speed of player. A complete documentation of these can be found in /Components/blockSpecs.jsx, which documents default values of all types of blocks. 
         - Example of a Delay block: 
