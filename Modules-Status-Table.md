@@ -5,7 +5,7 @@ Fields are:
 * **Audio Dev** - initials of developer currently working on this module's audio class.
 * **GUI** - "api" means the class implementing the GUI side of the module has been created, "devel" means the class implementation is under development, "done" means the GUI class is finished and integrated with the audio class.
 * **GUI Dev** - initials of developer currently working on this module's GUI class.
-* **Notes** - typically used to note what's broken or missing
+* **Notes** - typically used to note what's broken or missing. If there are extensive notes, e.g. design specs, analysis of how to draw filter response curves, etc., insert a link to another wiki page.
 
 | Module Name | Audio | Audio Dev | GUI | GUI Dev | Notes |
 |-------------|-------|-----------|-----|---------|-------|
