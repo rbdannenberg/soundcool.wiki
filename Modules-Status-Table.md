@@ -7,24 +7,23 @@ Fields are:
 * **GUI Dev** - initials of developer currently working on this module's GUI class.
 * **Notes** - typically used to note what's broken or missing. If there are extensive notes, e.g. design specs, analysis of how to draw filter response curves, etc., insert a link to another wiki page.
 
-| Module Name | Audio | Audio Dev | GUI | GUI Dev | Notes |
-|-------------|-------|-----------|-----|---------|-------|
-| Delay       | devel |     | done|     |       |
-| DirectInput | done  |     | done|     |       |
-| Envelope    |       |     |     |     |       |
-| Filter      |       |     |     |     |       |
-| Keyboard    |       |     |     |     |       |
-| Mixer       |       |     |     |     |       |
-| Pan         |       |     |     |     |       |
-| Pitch       |       |     |     |     |       |
-| Player      |       |     |     |     |       |
-| Record      |       |     |     |     |       |
-| Routing     |       |     |     |     |       |
-| SamplePlayer|       |     |     |     |       |
-| Scope       |       |     |     |     |       |
-| Sequencer   |       |     |     |     |       |
-| Signalgen   |       |     |     |     |       |
-| Speakers    |       |     |     |     |       |
-| Spectroscope |       |     |     |     |       |
-| Transposer  |       |     |     |     |       |
-
+| Module Name  | Audio | Audio Dev | GUI | GUI Dev | Notes |
+|--------------|-------|-----------|-----|---------|-------|
+| Delay        | devel |           | done|         |       |
+| DirectInput  | done  |           | done|         |       |
+| Envelope     |       |           |     |         |       |
+| Filter       |       |           |     |         |       |
+| Keyboard     |       |           |     |         |       |
+| Mixer        |       |           |     |         |       |
+| Pan          |       |           |     |         |       |
+| Pitch        |       |           |     |         |       |
+| Player       |       |           |     |         |       |
+| Record       |       |           |     |         |       |
+| Routing      |       |           |     |         |       |
+| SamplePlayer |       |           |     |         |       |
+| Scope        |       |           |     |         |       |
+| Sequencer    |       |           |     |         |       |
+| Signalgen    |       |           |     |         |       |
+| Speakers     |       |           |     |         |       |
+| Spectroscope |       |           |     |         |       |
+| Transposer   |       |   AJ      |     |         |       |
