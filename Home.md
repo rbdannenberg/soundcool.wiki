@@ -4,4 +4,4 @@ Welcome to the soundcool wiki!
 * [More implementation details and guide to Redux](GUI objects documentation)
 * [JavaScript style guidlines] for this project (short)
 * [Modules Status Table] - keeping track of who is doing what
-* [test](https://github.com/rbdannenberg/soundcool/wiki/Task-Specs)
+* [test](Task-Specs)
