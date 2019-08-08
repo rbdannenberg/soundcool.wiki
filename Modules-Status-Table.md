@@ -9,21 +9,21 @@ Fields are:
 
 | Module Name  | Audio | Audio Dev | GUI | GUI Dev | Notes |
 |--------------|-------|-----------|-----|---------|-------|
-| Delay        | devel |           | done|         |       |
+| Delay        | done  |           | done|         |       |
 | DirectInput  | done  |           | done|         |       |
 | Envelope     |       |           |     |         |       |
 | Filter       |       |           |     |         |       |
 | Keyboard     |       |           |     |         |       |
 | Mixer        |       |           |     |         |       |
-| Pan          |       |           |     |         |       |
-| Pitch        |       |           |     |         |       |
-| Player       |       |           |     |         |       |
+| Pan          | done  |           |     |         |       |
+| Pitch        | devel |   AJ      |     |         |       |
+| Player       | devel |   AJ      |     |         |       |
 | Record       |       |           |     |         |       |
 | Routing      |       |           |     |         |       |
-| SamplePlayer |       |           |     |         |       |
+| SamplePlayer | devel |   AJ      |     |         |       |
 | Scope        |       |           |     |         |       |
 | Sequencer    |       |           |     |         |       |
-| Signalgen    |       |           |     |         |       |
-| Speakers     |       |           |     |         |       |
-| Spectroscope |       |           |     |         |       |
-| Transposer   |       |   AJ      |     |         |       |
+| Signalgen    | done  |           |     |         |       |
+| Speakers     | done  |           |     |         |       |
+| Spectroscope | done  |           |     |         |       |
+| Transposer   | devel |   AJ      |     |         |       |
