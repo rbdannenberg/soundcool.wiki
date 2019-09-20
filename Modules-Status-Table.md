@@ -11,7 +11,7 @@ Fields are:
 |--------------|-------|-----------|-----|---------|-------|
 | Delay        | done  |           | done|         |       |
 | DirectInput  | done  |           | done|         |       |
-| Envelope     |       |           |     |         |       |
+| Envelope     |       |           | KZ  |         |       |
 | Filter       |       |           |     |         |       |
 | Keyboard     |       |           |     |         |       |
 | Mixer        |       |           |     |         |       |
@@ -23,7 +23,7 @@ Fields are:
 | SamplePlayer | devel |   AJ      |     |         |       |
 | Scope        |       |           |     |         |       |
 | Sequencer    |       |           |     |         |       |
-| Signalgen    | done  |           |     |         |       |
-| Speakers     | done  |           |     |         |       |
-| Spectroscope | done  |           |     |         |       |
+| Signalgen    | done  |           | done|         |       |
+| Speakers     | done  |           | done|         |       |
+| Spectroscope | done  |           | done|         |       |
 | Transposer   | devel |   AJ      |     |         |       |
