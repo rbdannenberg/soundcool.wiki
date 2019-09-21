@@ -11,12 +11,12 @@ Fields are:
 |--------------|-------|-----------|-----|---------|-------|
 | Delay        | done  |           | done|         |       |
 | DirectInput  | done  |           | done|         |       |
-| Envelope     |       |           | KZ  |         |       |
+| Envelope     | devel |   AJ      | KZ  |         |       |
 | Filter       |       |           |     |         |       |
 | Keyboard     |       |           |     |         |       |
 | Mixer        |       |           |     |         |       |
 | Pan          | done  |           |     |         |       |
-| Pitch        | devel |   AJ      |     |         |       |
+| Pitch        | done  |           |     |         |       |
 | Player       | devel |   AJ      |     |         |       |
 | Record       |       |           |     |         |       |
 | Routing      |       |           |     |         |       |
@@ -26,4 +26,4 @@ Fields are:
 | Signalgen    | done  |           | done|         |       |
 | Speakers     | done  |           | done|         |       |
 | Spectroscope | done  |           | done|         |       |
-| Transposer   | devel |   AJ      |     |         |       |
+| Transposer   | done  |           |     |         |       |
