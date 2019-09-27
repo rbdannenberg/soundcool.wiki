@@ -11,13 +11,13 @@ Fields are:
 |--------------|-------|-----------|-----|---------|-------|
 | Delay        | done  |           | done|         |       |
 | DirectInput  | done  |           | done|         |       |
-| Envelope     | devel |   AJ      | KZ  |         |       |
+| Envelope     | devel |   AJ      |devel|   KZ    |       |
 | Filter       |       |           |     |         |       |
 | Keyboard     |       |           |     |         |       |
 | Mixer        |       |           |     |         |       |
 | Pan          | done  |           |     |         |       |
 | Pitch        | done  |           |     |         |       |
-| Player       | devel |   AJ      | KZ  |         |       |
+| Player       | devel |   AJ      |devel|  KZ     |       |
 | Record       |       |           |     |         |       |
 | Routing      |       |           |     |         |       |
 | SamplePlayer | devel |   AJ      |     |         |       |
