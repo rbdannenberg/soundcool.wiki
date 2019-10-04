@@ -14,7 +14,7 @@ Fields are:
 | Envelope     | devel |   AJ      |devel|   KZ    |       |
 | Filter       |       |           |     |         |       |
 | Keyboard     |       |           |     |         |       |
-| Mixer        |       |           |     |         |       |
+| Mixer        | done  |           |     |         |       |
 | Pan          | done  |           |     |         |       |
 | Pitch        | done  |           |     |         |       |
 | Player       | devel |   AJ      |devel|  KZ     |       |
