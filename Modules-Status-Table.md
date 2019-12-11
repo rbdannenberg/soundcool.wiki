@@ -27,3 +27,7 @@ Fields are:
 | Speakers     | done  |           | done|         |       |
 | Spectroscope | done  |           | done|         |       |
 | Transposer   | done  |           |     |         |       |
+| Bubbler (VST)|  |           |     |         |       |
+| Reverb       |  |           |     |         |       |
+| Granular Synthesis|  |           |     |         |       |
+
