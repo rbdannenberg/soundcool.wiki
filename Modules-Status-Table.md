@@ -29,5 +29,5 @@ Fields are:
 | Transposer   | done  |           |     |         |       |
 | Bubbler (VST)|  |           |     |         |       |
 | Reverb       |  |           |     |         |       |
-| Granular Synthesis|  |           |     |         |       |
+| Granular Synthesis|  |           |  KZ | KZ      |       |
 
