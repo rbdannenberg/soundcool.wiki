@@ -1,5 +1,26 @@
 The following are what we decided are necessary for an initial release:
 
+## Screen Layout
+- Owner: Ziyi
+- Requirements: 
+    - Working Icons only
+    - Icons on left in 2 columns in both modes
+    - Icon for SignalGen module (currently missing)
+    - All buttons (mode, login, new project) either on left or on a single toolbar across the top.
+    - Column mode has no labels (create columns automatically)
+    - Column mode drag to anywhere (bottom of page or new column) works as expected.
+
+## OSC documentation
+- Owner: Amit, Roger
+
+## Modules in general
+- Owner: Kristin + ?
+- Requirement: 
+    - Size adjustment: See RBD email 4/15/20 12:12pm ET
+    - patching should work
+    - patching should be saved and should restore
+    - delete buttons should all work
+
 ## Player
 - Owner: Kristin
 - Status: [Modules Status Table](Modules-Status-Table)
@@ -23,6 +44,7 @@ The following are what we decided are necessary for an initial release:
 ## Installer
 - Owner: Amit
 - Status: ?
+- Requirement: monolithic binary to run Soundcool server on local host
 
 ## Local storage for sounds and projects
 - Owner: Roger
