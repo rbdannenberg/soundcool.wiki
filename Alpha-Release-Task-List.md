@@ -32,7 +32,7 @@ The following are what we decided are necessary for an initial release:
 ## Speaker
 - Owner: Roger
 - Status: Needs to be tested to confirm it is complete.
-- Audio Configuration: nothing required for Alpha, Ankit looking into what's possible within Web Audio
+- Audio Configuration: nothing required for Alpha, Ankit looking into what's possible within Web Audio. UPDATE: not much is possible. Probably we want to fix sample rate to 44100. Devices cannot be selected. One thing we could control is suggested latency. The semantics are implementation-dependent, so let's wait and see if we have any high-latency problems or low-latency glitches before trying to "fix" it with user control.
 
 ## Runs on local server
 - Owner: none
