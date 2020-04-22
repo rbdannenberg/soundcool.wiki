@@ -1,7 +1,7 @@
 The following are what we decided are necessary for an initial release:
 
 ## Screen Layout
-- Owner: Ziyi
+- Owner: Ziyi, Manuel
 - Requirements: 
     - Working Icons only
     - Icons on left in 2 columns in both modes
@@ -14,7 +14,7 @@ The following are what we decided are necessary for an initial release:
 - Owner: Amit, Roger
 
 ## Modules in general
-- Owner: Kristin + ?
+- Owner: Kristin + Amit
 - Requirement: 
     - Size adjustment: See RBD email 4/15/20 12:12pm ET
     - patching should work
@@ -32,10 +32,7 @@ The following are what we decided are necessary for an initial release:
 ## Speaker
 - Owner: Roger
 - Status: Needs to be tested to confirm it is complete.
-
-## OSC
-- Owner: Amit
-- Status: ?
+- Audio Configuration: nothing required for Alpha, Ankit looking into what's possible within Web Audio
 
 ## Runs on local server
 - Owner: none
