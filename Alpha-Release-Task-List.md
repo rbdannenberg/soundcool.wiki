@@ -39,9 +39,20 @@ The following are what we decided are necessary for an initial release:
 - Status: This is complete when everything else is complete. It's mentioned here just to remind everyone that we are not implementing a cloud service (yet).
 
 ## Installer
-- Owner: Amit
+- Owner: Amit & Roger
 - Status: ?
-- Requirement: monolithic binary to run Soundcool server on local host
+- Requirements: 
+    - monolithic binary to run Soundcool server on local host
+    - scripts and documentation for Roger to check out and document
+        1. verify_requirments_linux.sh: It will check if the system is missing any requirements
+        2. setup.sh: It covers the complete setup of soundcool project(e.g. mysql,.env, node_modules, etc.)
+        3. launch.sh: It launches the soundcool application
+
+Note: Make sure that the system meets the requirements before running setup.sh
+Everyone, please use the script and report the errors or improvements it can have.
+Also, Let me know if you think that we need a script for other functionalities.
+IMO a script to automatically clean and update the database is necessary.
+
 
 ## Local storage for sounds and projects
 - Owner: Roger
