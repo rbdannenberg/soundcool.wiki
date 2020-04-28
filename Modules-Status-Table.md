@@ -17,7 +17,7 @@ Fields are:
 | Mixer        | done  |           |devel|  KZ     |       |
 | Pan          | done  |           |     |         |       |
 | Pitch        | done  |           |     |         |       |
-| Player       | done  |           |devel|  KZ     |       |
+| Player       | done  |           |devel|  done     |       |
 | Record       |       |           |     |         |       |
 | Routing      |       |           |     |         |       |
 | SamplePlayer | devel |   AJ      |devel|   KZ    |       |
