@@ -14,13 +14,13 @@ Fields are:
 | Envelope     | devel |   AJ      |devel|   KZ    |       |
 | Filter       |       |           |     |         |       |
 | Keyboard     |       |           |     |         |       |
-| Mixer        | done  |           |devel|  KZ     |       |
+| Mixer        | done  |           |devel|  done    |       |
 | Pan          | done  |           |     |         |       |
 | Pitch        | done  |           |     |         |       |
 | Player       | done  |           |devel|  done     |       |
 | Record       |       |           |     |         |       |
 | Routing      |       |           |     |         |       |
-| SamplePlayer | devel |   AJ      |devel|   KZ    |       |
+| SamplePlayer | devel |   AJ      |devel|  done    |       |
 | Scope        |       |           |     |         |       |
 | Sequencer    |       |           |     |         |       |
 | Signalgen    | done  |           | done|         |       |
