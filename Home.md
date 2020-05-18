@@ -1,6 +1,7 @@
 Welcome to the soundcool wiki!
 * [Simple install and run pre-built Soundcool](simple-install-pre-built)
 * [Installing and building your own Soundcool](https://github.com/rbdannenberg/soundcool/blob/master/src/README.md)
+* [Bug priority tags](bug-priority-tags)
 * [Building a Lliurex boot disk on a usb drive to test Soundcool](lliurex-boot-from-usb)
 * [General Developer Documentation](https://github.com/rbdannenberg/soundcool/blob/master/doc/README.md) - for notes on UI and Audio software organization
 * [Design Notes](https://github.com/rbdannenberg/soundcool/blob/master/doc/design.md) - includes notes on back-end design
