@@ -11,9 +11,12 @@ Depending on your operating system:
         * The _Soundcool web page_ that runs in your browser. After starting the _server_, open a browser (Firefox, Google Chrome, or Microsoft Edge should all work) and type into the address bar: "localhost:5000". This should open the home page for Soundcool. You can create an account or log in with an existing account: "User 1" has ID `user1@welcome.com` with password `welcome`, and "User 2" has ID `user2@welcome.com` with password `welcome`.
 * Linux
     * download `soundcool_1.0_all.deb`
-    * Open this file. Linux should automatically run the package installer.
+    * Find this file and open it. Linux should automatically run the package installer.
+        * This should install /usr/bin/soundcool
+        * The Terminal command `command -v soundcool` should print `/usr/bin/soundcool` after installation.
+        * If there are problems, try the Terminal command `dpkg -i soundcool_1.0_all.deb`
     * Soundcool has two parts:
-        * A _server_ that runs in a Terminal window. You can start the server by typing `soundcool` in a terminal window, or you can find and run the Soundcool as an ordinary application. (Probably your desktop has an icon for "Show Applications" and you can find or search for Soundcool there.) Leave the server running while using Soundcool. You can close/kill it by typing Control-C twice into the terminal window.
+        * A _server_ that runs in a Terminal window. You can start the server by typing `soundcool` in a terminal window, or you can find and run Soundcool as an ordinary application. (Probably your desktop has an icon for "Show Applications" and you can find or search for Soundcool there.) Leave the server running while using Soundcool. You can close/kill it by typing Control-C twice into the terminal window.
         * The _Soundcool web page_ that runs in your browser. After starting the _server_, open a browser (Firefox and Google Chrome should both work) and type into the address bar: "localhost:5000". This should open the home page for Soundcool. You can create an account or log in with an existing account: "User 1" has ID `user1@welcome.com` with password `welcome`, and "User 2" has ID `user2@welcome.com` with password `welcome`.
 * Macintosh (_Not Available Yet_)
     * download the Mac disk image.
