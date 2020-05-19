@@ -10,29 +10,28 @@ Fields are:
 ## Alpha Release Modules 
 | Module Name  | Audio | Audio Dev | GUI | GUI Dev | Notes |
 |--------------|-------|-----------|-----|---------|-------|
-| Delay        | done  |           | done|         |       |
-| DirectInput  | done  |           | done|         |       |
-| Envelope     | devel |   AJ      |devel|   KZ    | Not usable.       |
-| Filter       |       |           |     |         |       |
-| Keyboard     |       |           |     |         | Not usable. No spec. Internal synth? WebMidi? Controls what?      |
+| Delay        | done  |           |     |         | Tooltip "Feedback in ms" should just be "Feedback"      |
+| DirectInput  | done  |           | |         | Remove settings button.  Pan does not work.      |
+| Mixer        | done  |           |devel|      | No meters.      |
+| Pan          | done  |           | done |         |       |
+| Player       | done  |           |devel|       | Not usable.      |
+| SamplePlayer | devel |   AJ      |devel|  done    | Not usable. (SND button crashes server.)      |
+| Scope        | done  |           | done|         |       |
+| Signalgen    | done  |           | done|         | Issue       |
+| Speakers     | done  |           |     |         | Issue 34      |
+| Spectroscope | done  |           | done|         | Is frequency range the same as Max version?     |
 
 ## Other Modules
 | Module Name  | Audio | Audio Dev | GUI | GUI Dev | Notes |
 |--------------|-------|-----------|-----|---------|-------|
-| Mixer        | done  |           |devel|  done    |       |
-| Pan          | done  |           | done |         |       |
+| Envelope     | devel |   AJ      |devel|   KZ    | Not usable.       |
+| Filter       |       |           |     |         |       |
+| GranSynth    |       |           | done| KZ      |       |
+| Keyboard     |       |           |     |         | Not usable. No spec. Internal synth? WebMidi? Controls what?      |
 | Pitch        | done  |           |     |         | Not usable.      |
-| Player       | done  |           |devel|       |       |
 | Record       |       |           |     |         |       |
+| Reverb       |       |           |     |         | Not started.      |
 | Routing      |       |           |     |         |       |
-| SamplePlayer | devel |   AJ      |devel|  done    |       |
-| Scope        |       |           |     |         |       |
-| Sequencer    |       |           |     |         |       |
-| Signalgen    | done  |           | done|         |       |
-| Speakers     | done  |           |     |         | Issue 34      |
-| Spectroscope | done  |           | done|         |       |
+| Sequencer    |       |           |     |         | Not usable.      |
 | Transposer   |       |           |     |         | Issue 13      |
-| GranSynth    |       |           |     |         |       |
-| Reverb       |       |           |     |         |       |
-| Granular Synthesis|  |           |  done | KZ      |       |
 
