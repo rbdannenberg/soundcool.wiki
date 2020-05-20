@@ -11,13 +11,13 @@ Fields are:
 | Module Name  | Audio | Audio Dev | GUI | GUI Dev | Notes |
 |--------------|-------|-----------|-----|---------|-------|
 | Delay        | done  |           |     |         | Tooltip "Feedback in ms" should just be "Feedback"      |
-| DirectInput  | done  |           | |         | Remove settings button.  Pan does not work.      |
-| Mixer        | done  |           |devel|      | No meters.      |
-| Pan          | done  |           | done |         |       |
-| Player       | done  |           |devel|       | Not usable.      |
-| SamplePlayer | devel |   AJ      |devel|  done    | Not usable. (SND button crashes server.)      |
-| Scope        | done  |           | done|         |       |
-| Signalgen    | done  |           | done|         | Issue       |
+| DirectInput  | done  |           |     |         | Remove settings button.  Pan does not work.      |
+| Mixer        | done  |           |devel|        | No meters.      |
+| Pan          | done  |           | done |        |       |
+| Player       | done  |           |devel|         | Not usable.      |
+| SamplePlayer | devel |   AJ      |     |         | Not usable. (SND button crashes server.)      |
+| Oscilloscope | done  |           | done|         |       |
+| Signalgen    | done  |           | done|         | Issue 67,68      |
 | Speakers     | done  |           |     |         | Issue 34      |
 | Spectroscope | done  |           | done|         | Is frequency range the same as Max version?     |
 
