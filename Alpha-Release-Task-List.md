@@ -38,17 +38,18 @@ The following are what we decided are necessary for an initial release:
 
 ## Player
 - Owner: Kristin
-- x0, x1, x2 buttons need outline to show they are buttons.
+- x0.01, x1, x2 buttons need outline to show they are buttons. - We have plenty of room to show text, so let's show x0.01 instead of x0 to be correct.
+- No meter display.
 - Status: [Modules Status Table](Modules-Status-Table)
 
 ## Mixer
 - Owner: Kristin
+- Patching seems to be broken.
 - Status: [Modules Status Table](Modules-Status-Table)
 
 ## Speaker
 - Owner: Roger
-- Status: needs outline around speaker icon to show it is a button.
-- Status: Needs to be tested to confirm it is complete.
+- Status: Good.
 - Audio Configuration: nothing required for Alpha, Ankit looking into what's possible within Web Audio. UPDATE: not much is possible. Probably we want to fix sample rate to 44100. Devices cannot be selected. One thing we could control is suggested latency. The semantics are implementation-dependent, so let's wait and see if we have any high-latency problems or low-latency glitches before trying to "fix" it with user control.
 
 ## Runs on local server
@@ -57,7 +58,7 @@ The following are what we decided are necessary for an initial release:
 
 ## Installer
 - Owner: Amit & Roger
-- Status: ?
+- Status: Done (Need final test when we have something ready to ship)
 - Requirements: 
     - package that installs monolithic binary to run Soundcool server on local host
     - scripts and documentation for Roger to check out and document
@@ -74,8 +75,4 @@ IMO a script to automatically clean and update the database is necessary.
 ## Local storage for sounds and projects
 - Owner: Roger
 - Status: Roger wants to test and review documentation. Maybe we're done.
-
-## Tested on Lliurex
-- Owner: Saul
-- Status: Do we know of any problems that are particular to Lliurex? Have we tried running on Lliurex?
 
