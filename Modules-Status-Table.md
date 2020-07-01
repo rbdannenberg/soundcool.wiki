@@ -14,24 +14,24 @@ Fields are:
 | DirectInput  | done  |           |     |         | Remove settings button.  Pan does not work.      |
 | Mixer        | done  |           |devel|        | No meters.      |
 | Pan          | done  |           | done |        |       |
-| Player       | done  |           |devel|         | Not usable.      |
-| SamplePlayer | devel |   AJ      |     |         | Not usable. (SND button crashes server.)      |
+| Player       | done  |           |devel|         | |
+| SamplePlayer | done |         |     |         | |
 | Oscilloscope | done  |           | done|         |       |
-| Signalgen    | done  |           | done|         | Issue 67,68      |
-| Speakers     | done  |           |     |         | Issue 34      |
+| Signalgen    | done  |           | done|         | |
+| Speakers     | done  |           |     |         | |
 | Spectroscope | done  |           | done|         | Is frequency range the same as Max version?     |
+| Transposer | done  |           | done|         |     |
 
 ## Other Modules
 | Module Name  | Audio | Audio Dev | GUI | GUI Dev | Notes |
 |--------------|-------|-----------|-----|---------|-------|
-| Envelope     | devel |   AJ      |devel|   KZ    | Not usable.       |
+| Envelope     | done  |         |devel|   KZ    | Not usable.       |
 | Filter       |       |           |     |         |       |
-| GranSynth    |       |           | done| KZ      |       |
+| GranSynth    | done  |           | done| KZ      |       |
 | Keyboard     |       |           |     |         | Not usable. No spec. Internal synth? WebMidi? Controls what?      |
 | Pitch        | done  |           |     |         | Not usable.      |
 | Record       |       |           |     |         |       |
-| Reverb       |       |           |     |         | Not started.      |
-| Routing      |       |           |     |         |       |
+| Reverb       | done  |           |     |         | Not started.      |
+| Routing      | done  |           |     |         |       |
 | Sequencer    |       |           |     |         | Not usable.      |
-| Transposer   |       |           |     |         | Issue 13      |
 
