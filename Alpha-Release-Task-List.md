@@ -27,12 +27,12 @@ The following are what we decided are necessary for an initial release:
 
 ## OSC documentation
 - Owner: Amit, Roger
+- OSC does not seem to work now. See also Issue #84 for additional work.
 
 ## Modules in general
 - Owner: Kristin + Amit
 - Requirement: 
-    - Size adjustment: See RBD email 4/15/20 12:12pm ET
-    - patching should work
+    - patching should work -- Try hooking up a player to Mixer input.
     - patching should be saved and should restore
     - delete buttons should all work
 
