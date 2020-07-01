@@ -10,21 +10,20 @@ The following are what we decided are necessary for an initial release:
     - Project is deleted if you move off the project edit page. That's rude. Require confirmation to exit the page if project has been modified.
     - Projects page has "Import" button. Do we have an "Export" button? If not, remove the "Import" button.
     - Floating view editing region should not have such large margins; maximum width should expand to width allowed by window.
+    - See issue #47 - Project Editor GUI
 ## Project Menu
 - Owner: ?
 - Requirement:
-    - Remove Create Project tab -- open the Project Editor with the Projects tab
-    - Remove Create button on Project Editor page
     - Projects tab should open a drop-down menu:
-        - New -- creates an empty editor window
-        - Open -- opens what is currently called "ProjectMenu," a list of projects with Actions choices of Edit, Share, Copy, and Delete
+        - New (DONE) -- creates an empty editor window
+        - Open (DONE) -- opens what is currently called "ProjectMenu," a list of projects with Actions choices of Edit, Share, Copy, and Delete
             - Note the addition of "Copy" - this should prompt for a name and description. Equivalent to "Open" followed by "Save As...", but the project is not actually opened in the editor.
-        - Save -- saves the current project from the editor. If user is not editing a saved project, the user is prompted for a name and description.
-        - Save As... -- prompts for a name and description (default to current name with " copy 1", " copy 2", etc. appended) and then saves under the new name.
+        - Save (DONE) -- saves the current project from the editor. If user is not editing a saved project, the user is prompted for a name and description.
+        - Save As... (NOT DONE) -- prompts for a name and description (default to current name with " copy 1", " copy 2", etc. appended) and then saves under the new name.
         - Export -- allows user to download a .json representation of the project. This can be imported using the Import menu item.
-        - Import -- prompts to upload a .json file representation of a project and adds it to the list of projects.
-        - Use Floating View/Use Column View -- changes the view mode to/from floating or columns.
-        - It would be nice to have recent projects appear in the drop-down menu to allow a single selection to open a recently edited project.
+        - Import (NOT DONE) -- prompts to upload a .json file representation of a project and adds it to the list of projects.
+        - Use Floating View/Use Column View -- changes the view mode to/from floating or columns. (works, but confusing labels)
+        - (NOT DONE) It would be nice to have recent projects appear in the drop-down menu to allow a single selection to open a recently edited project.
 
 ## OSC documentation
 - Owner: Amit, Roger
