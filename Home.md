@@ -9,4 +9,6 @@ Welcome to the soundcool wiki!
 * [JavaScript style guidelines](JavaScript-style-guidelines) for this project (short)
 * [Modules Status Table](Modules-Status-Table) - keeping track of who is doing what
 * [Alpha Release Task List](Alpha-Release-Task-List) - what are we doing now, and who is doing it?
+* [Regression Tests/Procedures](Regression-tests) - what crashes or used to crash Soundcool. Tests to perform before release.
+
 
