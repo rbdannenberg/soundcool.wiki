@@ -1,15 +1,19 @@
 The following are what we decided are necessary for an initial release:
 
+When something is completed, please mark it with &#x2753; to request testing.
+
+DO NOT USE &#x1F44D; (reserved for RBD).
+
 ## Screen Layout
 - Owner: Ziyi, Manuel
 - Requirements: 
     - Working Icons only
-    - If you create a project without logging in, then log in, your project is deleted. That's just rude. Either
+    - &#x1F534; If you create a project without logging in, then log in, your project is deleted. That's just rude. Either
         - disable project creation unless you are logged in, OR
-        - preserve project while unlogged-in user registers or logs in, then allow the project to be saved
-    - Project is deleted if you move off the project edit page. That's rude. Require confirmation to exit the page if project has been modified.
-    - Projects page has "Import" button. Do we have an "Export" button? If not, remove the "Import" button.
-    - Floating view editing region should not have such large margins; maximum width should expand to width allowed by window.
+        - &#x1F49A; preserve project while unlogged-in user registers or logs in, then allow the project to be saved
+    - &#x1F44D; Project is deleted if you move off the project edit page. That's rude. Require confirmation to exit the page if project has been modified.
+    - Projects page has "Export" button. Should we have an "Import" button?
+    - &#x1F534; Floating view editing region has strange behavior and a visible border. Maximum width should expand to width allowed by window. Region has big right margin (try dragging something to the far right.)
     - See issue #47 - Project Editor GUI
 ## Project Menu
 - Owner: ?
