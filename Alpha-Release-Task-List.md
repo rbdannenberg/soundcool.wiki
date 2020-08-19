@@ -52,19 +52,20 @@ If checkbox is hard to implement, just replace "Floating View" with "□Column V
 ## Modules in general
 - Owner: Kristin + Amit
 - Requirement: 
-    - patching should work -- Try hooking up a player to Mixer input.
+    - &#x1F534; patching should work -- Try hooking up a player to Mixer input.
     - patching should be saved and should restore
-    - delete buttons should all work
+    - &#x1F534; delete buttons should all work
 
 ## Player
 - Owner: Kristin
 - x0.01, x1, x2 buttons need outline to show they are buttons. - We have plenty of room to show text, so let's show x0.01 instead of x0 to be correct.
-- No meter display.
+- &#x1F44D; No meter display.
 - Status: [Modules Status Table](Modules-Status-Table)
 
 ## Mixer
 - Owner: Kristin
 - Patching seems to be broken.
+- &#x1F44D; No meters on inputs.
 - Status: [Modules Status Table](Modules-Status-Table)
 
 ## Speaker
