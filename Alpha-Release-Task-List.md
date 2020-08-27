@@ -1,49 +1,52 @@
 The following are what we decided are necessary for an initial release:
 
-When something is completed, please mark it with &#x2753; to request testing.
-
-DO NOT USE &#x1F44D; (reserved for RBD).
+**Key:
+- 🔴 - a problem. Needs work. Feel free to add additional problems.
+- ❓ - use this when a problem (🔴) has been fixed. A indication that RBD should test.
+- 👍 - Roger agrees this problem is fixed (icon reserved for RBD).
+- 💚 - marks preferred option or solution.
+- Feel free to add your own markers/tags. [Here's a list.](https://unicode.org/emoji/charts/full-emoji-list.html)
 
 ## Screen Layout
-- Owner: Ziyi, Manuel
+- Owner: Amit
 - Requirements: 
     - Working Icons only
-    - &#x1F534; If you create a project without logging in, then log in, your project is deleted. That's just rude. Either
+    - 🔴 If you create a project without logging in, then log in, your project is deleted. That's just rude. Either
         - disable project creation unless you are logged in, OR
-        - &#x1F49A; preserve project while unlogged-in user registers or logs in, then allow the project to be saved
-    - &#x1F44D; Project is deleted if you move off the project edit page. That's rude. Require confirmation to exit the page if project has been modified.
+        - 💚 preserve project while unlogged-in user registers or logs in, then allow the project to be saved
+    - 👍 Project is deleted if you move off the project edit page. That's rude. Require confirmation to exit the page if project has been modified.
     - Projects page has "Export" button. Should we have an "Import" button?
-    - &#x1F534; Floating view editing region has strange behavior and a visible border. Maximum width should expand to width allowed by window. Region has big right margin (try dragging something to the far right.)
+    - 🔴 Floating view editing region has strange behavior and a visible border. Maximum width should expand to width allowed by window. Region has big right margin (try dragging something to the far right.)
     - More Project Editor GUI details
-        - &#x1F534; cannot expand vertically by much -- really unusable if you want a larger window
-        - &#x1F534; why do we have any panel at all instead of just using the main window where the icons are?
-        - &#x1F534; why can't this window be the entire browser window (except for the menu bar?) Can we make the window resize when you drag a module beyond the border? If not, let's just have a fixed sized window for Alpha, or one step better would be put a drag-able handle on the bottom of the window that you could use to make the edit area taller.
-        - &#x1F534; Column view has similar problems with large margins
-        - &#x1F534; Column view: columns disappear if you make the window narrower with no scroll bar to find them.
-        - &#x1F534; Column view has nice drag interaction. Floating view has only a tiny drag icon you have to use. (And now the drag behavior is different in the two views.)
-        - &#x1F534; Big margins around modules in Column mode.
-        - &#x1F44D; Icons at the top left (currently not at the top).
-        - &#x1F44D; Tooltips float off screen -- especially bad for icons on the left edge of screen.
-        - &#x1F44D; Many icons are for modules that are not implemented. Need to remove non-functional icons. See Alpha Release Modules for list of modules: https://github.com/rbdannenberg/soundcool/wiki/Modules-Status-Table
-        - &#x1F44D; "About Us" needs work. Every name has "description" below it. Not sure what our roles should be, but let's fix it.
-        - &#x1F44D; GranSynth module minimize, close and out buttons are in the wrong places.
-        - &#x1F534; SignalGen module minimize causes a crash.
-        - &#x1F44D; Project Menu: Change "Floating view: On" to "Column View"; change "Floating View: Off" to "Floating View" (OK, thanks for implementing what I asked for, but it still seems wrong. I think we need something like "[ ] Column View" with a clear checkbox that is checked when in column view. If checkbox is hard to implement, just replace "Floating View" with "□Column View" and replace "Column View" with "✔Column View" (Maybe you can find better characters -- I was looking for just an empty box and a matching box with an X or check.)
+        - 🔴 cannot expand vertically by much -- really unusable if you want a larger window
+        - 🔴 why do we have any panel at all instead of just using the main window where the icons are?
+        - 🔴 why can't this window be the entire browser window (except for the menu bar?) Can we make the window resize when you drag a module beyond the border? If not, let's just have a fixed sized window for Alpha, or one step better would be put a drag-able handle on the bottom of the window that you could use to make the edit area taller.
+        - 🔴 Column view has similar problems with large margins
+        - 🔴 Column view: columns disappear if you make the window narrower with no scroll bar to find them.
+        - 🔴 Column view has nice drag interaction. Floating view has only a tiny drag icon you have to use. (And now the drag behavior is different in the two views.)
+        - 🔴 Big margins around modules in Column mode.
+        - 🔴 Icons at the top left (currently not at the top).
+        - 👍 Tooltips float off screen -- especially bad for icons on the left edge of screen.
+        - 👍 Many icons are for modules that are not implemented. Need to remove non-functional icons. See Alpha Release Modules for list of modules: https://github.com/rbdannenberg/soundcool/wiki/Modules-Status-Table
+        - 👍 "About Us" needs work. Every name has "description" below it. Not sure what our roles should be, but let's fix it.
+        - 👍 GranSynth module minimize, close and out buttons are in the wrong places.
+        - 🔴 SignalGen module minimize causes a crash.
+        - 👍 Project Menu: Change "Floating view: On" to "Column View"; change "Floating View: Off" to "Floating View" (OK, thanks for implementing what I asked for, but it still seems wrong. I think we need something like "[ ] Column View" with a clear checkbox that is checked when in column view. If checkbox is hard to implement, just replace "Floating View" with "□Column View" and replace "Column View" with "✔Column View" (Maybe you can find better characters -- I was looking for just an empty box and a matching box with an X or check.)
 If checkbox is hard to implement, just replace "Floating View" with "□Column View" and replace "Column View" with "✔Column View" (Maybe you can find better characters -- I was looking for just an empty box and a matching box with an X or check.) [consider X and ✔ to be equivalent -- right now you can switch from X to ✔ but that's very confusing and non-standard]
-        - &#x1F44D; Why is Soundcool icon not on the far left?
-        - &#x1F44D; When I put speaker at the top of column, gransynth below it, and connect gransynth to speaker, they swapped places(!)
-        - &#x1F44D; I got two tooltips for the same icon to appear at the same time in different font sizes. Might be related to changing from column mode to floating view and back.
+        - 👍 Why is Soundcool icon not on the far left?
+        - 👍 When I put speaker at the top of column, gransynth below it, and connect gransynth to speaker, they swapped places(!)
+        - 👍 I got two tooltips for the same icon to appear at the same time in different font sizes. Might be related to changing from column mode to floating view and back.
 
     - Project Menu Requirements:
     - Projects tab should open a drop-down menu:
-        - &#x1F44D; New -- creates an empty editor window
-        - &#x1F44D; Open -- opens what is currently called "ProjectMenu," a list of projects with Actions choices of Edit, Share, Copy, and Delete
-        - &#x1F44D; Save -- saves the current project from the editor. If user is not editing a saved project, the user is prompted for a name and description.
-        - &#x1F534; Save As... -- prompts for a name and description (default to current name with " copy 1", " copy 2", etc. appended) and then saves under the new name.
-        - &#x1F44D; Export -- allows user to download a .json representation of the project. This can be imported using the Import menu item.
-        - &#x1F534; Import -- prompts to upload a .json file representation of a project and adds it to the list of projects.
-        - &#x1F44D; Use Floating View/Use Column View -- changes the view mode to/from floating or columns. (works, but confusing labels)
-        - &#x1F534; It would be nice to have recent projects appear in the drop-down menu to allow a single selection to open a recently edited project.
+        - 👍 New -- creates an empty editor window
+        - 👍 Open -- opens what is currently called "ProjectMenu," a list of projects with Actions choices of Edit, Share, Copy, and Delete
+        - 👍 Save -- saves the current project from the editor. If user is not editing a saved project, the user is prompted for a name and description.
+        - 🔴 Save As... -- prompts for a name and description (default to current name with " copy 1", " copy 2", etc. appended) and then saves under the new name.
+        - 👍 Export -- allows user to download a .json representation of the project. This can be imported using the Import menu item.
+        - 🔴 Import -- prompts to upload a .json file representation of a project and adds it to the list of projects.
+        - 👍 Use Floating View/Use Column View -- changes the view mode to/from floating or columns. (works, but confusing labels)
+        - 🔴 It would be nice to have recent projects appear in the drop-down menu to allow a single selection to open a recently edited project.
 
 ## OSC documentation
 - Owner: Amit, Roger
@@ -52,20 +55,20 @@ If checkbox is hard to implement, just replace "Floating View" with "□Column V
 ## Modules in general
 - Owner: Kristin + Amit
 - Requirement: 
-    - &#x1F534; patching should work -- Try hooking up a player to Mixer input.
+    - 🔴 patching should work -- Try hooking up a player to Mixer input.
     - patching should be saved and should restore
-    - &#x1F534; delete buttons should all work
+    - 🔴 delete buttons should all work
 
 ## Player
 - Owner: Kristin
 - x0.01, x1, x2 buttons need outline to show they are buttons. - We have plenty of room to show text, so let's show x0.01 instead of x0 to be correct.
-- &#x1F44D; No meter display.
+- 👍 No meter display.
 - Status: [Modules Status Table](Modules-Status-Table)
 
 ## Mixer
 - Owner: Kristin
 - Patching seems to be broken.
-- &#x1F44D; No meters on inputs.
+- 👍 No meters on inputs.
 - Status: [Modules Status Table](Modules-Status-Table)
 
 ## Speaker
