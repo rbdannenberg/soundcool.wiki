@@ -1,9 +1,10 @@
 The following are what we decided are necessary for an initial release:
 
-**Key:
+**Key**:
 - 🔴 - a problem. Needs work. Feel free to add additional problems.
 - ❓ - use this when a problem (🔴) has been fixed. A indication that RBD should test.
 - 👍 - Roger agrees this problem is fixed (icon reserved for RBD).
+- ⏳ - module waiting for general fixes before further testing (but feel free to test now and report module-specific problems)
 - 💚 - marks preferred option or solution.
 - Feel free to add your own markers/tags. [Here's a list.](https://unicode.org/emoji/charts/full-emoji-list.html)
 
@@ -59,30 +60,54 @@ If checkbox is hard to implement, just replace "Floating View" with "□Column V
     - patching should be saved and should restore
     - 🔴 delete buttons should all work
 
+## Delay
+ - ⏳ (not able to completely test yet)
+
+## Direct Input
+ - ⏳ (not able to completely test yet)
+
+## Pan
+ - ⏳ (not able to completely test yet)
+
+## Sample Player
+ - ⏳ (not able to completely test yet)
+
+## Oscilloscope
+ - ⏳ (not able to completely test yet)
+
+## Spectroscope
+ - ⏳ (not able to completely test yet)
+
+## Signalgen
+ - ⏳ (not able to completely test yet)
+
+## Transposer
+ - ⏳ (not able to completely test yet)
+
 ## Player
-- Owner: Kristin
-- x0.01, x1, x2 buttons need outline to show they are buttons. - We have plenty of room to show text, so let's show x0.01 instead of x0 to be correct.
-- 👍 No meter display.
-- Status: [Modules Status Table](Modules-Status-Table)
+ - ⏳ (not able to completely test yet)
+ - Owner: Kristin
+ - 🔴 x0.01, x1, x2 buttons need outline to show they are buttons. - We have plenty of room to show text, so let's show x0.01 instead of x0 to be correct.
+ - 👍 No meter display.
 
 ## Mixer
-- Owner: Kristin
-- Patching seems to be broken.
-- 👍 No meters on inputs.
-- Status: [Modules Status Table](Modules-Status-Table)
+ - ⏳ (not able to completely test yet), Patching seems to be broken.
+ - Owner: Kristin
+ - 👍 No meters on inputs.
 
 ## Speaker
-- Owner: Roger
-- Status: Good.
-- Audio Configuration: nothing required for Alpha, Ankit looking into what's possible within Web Audio. UPDATE: not much is possible. Probably we want to fix sample rate to 44100. Devices cannot be selected. One thing we could control is suggested latency. The semantics are implementation-dependent, so let's wait and see if we have any high-latency problems or low-latency glitches before trying to "fix" it with user control.
+ - ⏳ (not able to completely test yet), Patching seems to be broken.
+ - Owner: Roger
+ - Status: Good.
+ - Audio Configuration: nothing required for Alpha, Ankit looking into what's possible within Web Audio. UPDATE: not much is possible. Probably we want to fix sample rate to 44100. Devices cannot be selected. One thing we could control is suggested latency. The semantics are implementation-dependent, so let's wait and see if we have any high-latency problems or low-latency glitches before trying to "fix" it with user control.
 
 ## Runs on local server
 - Owner: none
-- Status: This is complete when everything else is complete. It's mentioned here just to remind everyone that we are not implementing a cloud service (yet).
+- ⏳ Status: This is complete when everything else is complete. It's mentioned here just to remind everyone that we are not implementing a cloud service (yet).
 
 ## Installer
 - Owner: Amit & Roger
-- Status: Done (Need final test when we have something ready to ship)
+- 👍 Status: Done (Need final test when we have something ready to ship)
 - Requirements: 
     - package that installs monolithic binary to run Soundcool server on local host
     - scripts and documentation for Roger to check out and document
@@ -98,5 +123,5 @@ IMO a script to automatically clean and update the database is necessary.
 
 ## Local storage for sounds and projects
 - Owner: Roger
-- Status: Roger wants to test and review documentation. Maybe we're done.
+- 👍 Status: Roger wants to test and review documentation. Maybe we're done.
 
