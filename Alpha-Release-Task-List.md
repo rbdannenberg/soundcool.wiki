@@ -31,7 +31,7 @@ The following are what we decided are necessary for an initial release:
         - 👍 Many icons are for modules that are not implemented. Need to remove non-functional icons. See Alpha Release Modules for list of modules: https://github.com/rbdannenberg/soundcool/wiki/Modules-Status-Table
         - 👍 "About Us" needs work. Every name has "description" below it. Not sure what our roles should be, but let's fix it.
         - 👍 GranSynth module minimize, close and out buttons are in the wrong places.
-        - 🔴 SignalGen module minimize causes a crash.
+        - ❓ SignalGen module minimize causes a crash.
         - 👍 Project Menu: Change "Floating view: On" to "Column View"; change "Floating View: Off" to "Floating View" (OK, thanks for implementing what I asked for, but it still seems wrong. I think we need something like "[ ] Column View" with a clear checkbox that is checked when in column view. If checkbox is hard to implement, just replace "Floating View" with "□Column View" and replace "Column View" with "✔Column View" (Maybe you can find better characters -- I was looking for just an empty box and a matching box with an X or check.)
 If checkbox is hard to implement, just replace "Floating View" with "□Column View" and replace "Column View" with "✔Column View" (Maybe you can find better characters -- I was looking for just an empty box and a matching box with an X or check.) [consider X and ✔ to be equivalent -- right now you can switch from X to ✔ but that's very confusing and non-standard]
         - 👍 Why is Soundcool icon not on the far left?
