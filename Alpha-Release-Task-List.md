@@ -56,7 +56,7 @@ If checkbox is hard to implement, just replace "Floating View" with "□Column V
 ## Modules in general
 - Owner: Kristin + Amit
 - Requirement: 
-    - 🔴 patching should work -- Try hooking up a player to Mixer input.
+    - ❓ patching should work -- Try hooking up a player to Mixer input.
     - patching should be saved and should restore
     - 🔴 delete buttons should all work
 
@@ -87,7 +87,7 @@ If checkbox is hard to implement, just replace "Floating View" with "□Column V
 ## Player
  - ⏳ (not able to completely test yet)
  - Owner: Kristin
- - 🔴 x0.01, x1, x2 buttons need outline to show they are buttons. - We have plenty of room to show text, so let's show x0.01 instead of x0 to be correct.
+ - ❓ x0.01, x1, x2 buttons need outline to show they are buttons. - We have plenty of room to show text, so let's show x0.01 instead of x0 to be correct.
  - 👍 No meter display.
 
 ## Mixer
