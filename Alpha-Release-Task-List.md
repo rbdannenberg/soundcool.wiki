@@ -43,9 +43,9 @@ If checkbox is hard to implement, just replace "Floating View" with "□Column V
         - 👍 New -- creates an empty editor window
         - 👍 Open -- opens what is currently called "ProjectMenu," a list of projects with Actions choices of Edit, Share, Copy, and Delete
         - 👍 Save -- saves the current project from the editor. If user is not editing a saved project, the user is prompted for a name and description.
-        - 🔴 Save As... -- prompts for a name and description (default to current name with " copy 1", " copy 2", etc. appended) and then saves under the new name.
+        - ❓ Save As... -- prompts for a name and description (default to current name with " copy 1", " copy 2", etc. appended) and then saves under the new name.
         - 👍 Export -- allows user to download a .json representation of the project. This can be imported using the Import menu item.
-        - 🔴 Import -- prompts to upload a .json file representation of a project and adds it to the list of projects.
+        - ❓ Import -- prompts to upload a .json file representation of a project and adds it to the list of projects.
         - 👍 Use Floating View/Use Column View -- changes the view mode to/from floating or columns. (works, but confusing labels)
         - 🔴 It would be nice to have recent projects appear in the drop-down menu to allow a single selection to open a recently edited project.
 
@@ -58,7 +58,7 @@ If checkbox is hard to implement, just replace "Floating View" with "□Column V
 - Requirement: 
     - ❓ patching should work -- Try hooking up a player to Mixer input.
     - patching should be saved and should restore
-    - 🔴 delete buttons should all work
+    - ❓ delete buttons should all work
 
 ## Delay
  - ⏳ (not able to completely test yet)
