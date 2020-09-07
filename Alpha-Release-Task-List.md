@@ -57,7 +57,7 @@ If checkbox is hard to implement, just replace "Floating View" with "□Column V
 - Owner: Kristin + Amit
 - Requirement: 
     - ❓ patching should work -- Try hooking up a player to Mixer input.
-    - patching should be saved and should restore
+    - 🔴 patching should be saved and should restore
     - ❓ delete buttons should all work
 
 ## Delay
