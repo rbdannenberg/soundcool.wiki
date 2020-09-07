@@ -91,7 +91,8 @@ If checkbox is hard to implement, just replace "Floating View" with "□Column V
  - 👍 No meter display.
 
 ## Mixer
- - ⏳ (not able to completely test yet), Patching seems to be broken.
+ - ⏳ (not able to completely test yet), 
+ - ❓ Patching seems to be broken.
  - Owner: Kristin
  - 👍 No meters on inputs.
 
