@@ -83,6 +83,7 @@ If checkbox is hard to implement, just replace "Floating View" with "□Column V
 
 ## Transposer
  - ⏳ (not able to completely test yet)
+ - I think there are some poppings (when tried with audio), but not sure if it's expected since there are grains we are operating on. 
 
 ## Player
  - ⏳ (not able to completely test yet)
