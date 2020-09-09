@@ -56,9 +56,9 @@ If checkbox is hard to implement, just replace "Floating View" with "□Column V
 ## Modules in general
 - Owner: Kristin + Amit
 - Requirement: 
-    - 🔴 patching should work -- Try hooking up a player to Mixer input and then disconnecting it.
+    - ❓ patching should work -- Try hooking up a player to Mixer input and then disconnecting it.
     - 🔴 patching should be saved and should restore
-    - 🔴 delete buttons should all work - make a new project. Create one of every module. Delete the modules one-by-one. Project will crash. (What did the Dalai Lama say to the hot dog vendor? "Make me one with everything." 😁)
+    - ❓ delete buttons should all work - make a new project. Create one of every module. Delete the modules one-by-one. Project will crash. (What did the Dalai Lama say to the hot dog vendor? "Make me one with everything." 😁)
 
 ## Delay
  - ⏳ (not able to completely test yet)
