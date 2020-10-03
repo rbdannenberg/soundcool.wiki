@@ -58,7 +58,7 @@ If checkbox is hard to implement, just replace "Floating View" with "□Column V
 
 ## OSC documentation
 - Owner: Amit, Roger
-- OSC does not seem to work now. See also Issue #84 for additional work.
+- 🔴 OSC does not seem to work now. See also Issue #84 for additional work.
 
 ## Modules in general
 - Owner: Kristin + Amit
