@@ -1,7 +1,8 @@
 The following are what we decided are necessary for an initial release:
 
 **Key**:
-- 🔴 - a problem. Needs work. Feel free to add additional problems.
+- 🔴 - a problem - critical for release. Needs work. Feel free to add additional problems.
+- 👿 - a problem - not critical for release. Feel free to add additional problems.
 - ❓ - use this when a problem (🔴) has been fixed. A indication that RBD should test.
 - 👍 - Roger agrees this problem is fixed (icon reserved for RBD).
 - ⏳ - module waiting for general fixes before further testing (but feel free to test now and report module-specific problems)
@@ -20,21 +21,24 @@ The following are what we decided are necessary for an initial release:
       2. Even better, the buttons could say "Save project" (**Default**), "Continue without saving", and "Go back", where "Save project" would "Go back" and "Project:Save" in one step.
       3. Option 3 is to use more conventional but clear options "Stay on Page" (**Default**) and "Leave Page", with matching words in the warning: "**WARNING**: if you leave this page without saving your project, you will lose current changes."
     - Projects page has "Export" button. Should we have an "Import" button?
-    - 🔴 Floating view editing region has strange behavior and a visible border. Maximum width should expand to width allowed by window. Region has big right margin (try dragging something to the far right.)
-    - More Project Editor GUI details
-        - 🔴 cannot expand vertically by much -- really unusable if you want a larger window
-        - 🔴 why do we have any panel at all instead of just using the main window where the icons are?
-        - 🔴 why can't this window be the entire browser window (except for the menu bar?) Can we make the window resize when you drag a module beyond the border? If not, let's just have a fixed sized window for Alpha, or one step better would be put a drag-able handle on the bottom of the window that you could use to make the edit area taller.
-        - 🔴 Column view has similar problems with large margins
-        - 🔴 Column view: columns disappear if you make the window narrower with no scroll bar to find them.
-        - 🔴 Column view has nice drag interaction. Floating view has only a tiny drag icon you have to use. (And now the drag behavior is different in the two views.)
-        - 🔴 Big margins around modules in Column mode.
-        - 🔴 Icons at the top left (currently not at the top).
+    - Project Editor GUI details (for floating mode):
+        - 🔴 If we cannot fix floating mode, we don't need two modes for Alpha release, but one has to be good.
+        - 🔴 Floating view has only a tiny drag icon you have to use. (And the drag behavior is different in the two views.)
+        - 🔴 Floating view editing region has strange behavior and a visible border. Maximum width should expand to width allowed by window. Region has big right margin (try dragging something to the far right.)
+    - Project Editor GUI details (for column mode):
+        - 🔴 If we cannot fix column mode, we don't need two modes for Alpha release, but one has to be good.
+        - 🔴 The top of columns could be aligned with the top of the window and the top of the module palette -- why the space at top?
+        - 👍 cannot expand vertically by much -- really unusable if you want a larger window
+        - 👍 why do we have any panel at all instead of just using the main window where the icons are?
+        - 👍 why can't this window be the entire browser window (except for the menu bar?) Can we make the window resize when you drag a module beyond the border? If not, let's just have a fixed sized window for Alpha, or one step better would be put a drag-able handle on the bottom of the window that you could use to make the edit area taller.
+        - 👍 Column view has large margins between modules.
+        - 👍 Column view: columns disappear if you make the window narrower with no scroll bar to find them.
+        - 👍 Icons at the top left (currently not at the top).
         - 👍 Tooltips float off screen -- especially bad for icons on the left edge of screen.
         - 👍 Many icons are for modules that are not implemented. Need to remove non-functional icons. See Alpha Release Modules for list of modules: https://github.com/rbdannenberg/soundcool/wiki/Modules-Status-Table
         - 👍 "About Us" needs work. Every name has "description" below it. Not sure what our roles should be, but let's fix it.
         - 👍 GranSynth module minimize, close and out buttons are in the wrong places.
-        - ❓ SignalGen module minimize causes a crash: Create Signalgen. Create Player. Create Speaker. Minimize Signalgen. Minimize Speaker. Delete Speaker. Click Signalgen minimize button. This should maximize the Signalgen, but instead, the project editor crashes.
+        - 👍 SignalGen module minimize causes a crash: Create Signalgen. Create Player. Create Speaker. Minimize Signalgen. Minimize Speaker. Delete Speaker. Click Signalgen minimize button. This should maximize the Signalgen, but instead, the project editor crashes.
         - 👍 Project Menu: Change "Floating view: On" to "Column View"; change "Floating View: Off" to "Floating View" (OK, thanks for implementing what I asked for, but it still seems wrong. I think we need something like "[ ] Column View" with a clear checkbox that is checked when in column view. If checkbox is hard to implement, just replace "Floating View" with "□Column View" and replace "Column View" with "✔Column View" (Maybe you can find better characters -- I was looking for just an empty box and a matching box with an X or check.)
 If checkbox is hard to implement, just replace "Floating View" with "□Column View" and replace "Column View" with "✔Column View" (Maybe you can find better characters -- I was looking for just an empty box and a matching box with an X or check.) [consider X and ✔ to be equivalent -- right now you can switch from X to ✔ but that's very confusing and non-standard]
         - 👍 Why is Soundcool icon not on the far left?
@@ -46,11 +50,11 @@ If checkbox is hard to implement, just replace "Floating View" with "□Column V
         - 👍 New -- creates an empty editor window
         - 👍 Open -- opens what is currently called "ProjectMenu," a list of projects with Actions choices of Edit, Share, Copy, and Delete
         - 👍 Save -- saves the current project from the editor. If user is not editing a saved project, the user is prompted for a name and description.
-        - 🔴 Save As... -- prompts for a name and description (default to current name with " copy 1", " copy 2", etc. appended) and then saves under the new name.
+        - 👿 Save As... -- prompts for a name and description (default to current name with " copy 1", " copy 2", etc. appended) and then saves under the new name.
         - 👍 Export -- allows user to download a .json representation of the project. This can be imported using the Import menu item.
-        - 🔴 Import -- prompts to upload a .json file representation of a project and adds it to the list of projects.
+        - 👿 Import -- prompts to upload a .json file representation of a project and adds it to the list of projects. (Or else, remove for Alpha release)
         - 👍 Use Floating View/Use Column View -- changes the view mode to/from floating or columns. (works, but confusing labels)
-        - 🔴 It would be nice to have recent projects appear in the drop-down menu to allow a single selection to open a recently edited project.
+        - 👿 It would be nice to have recent projects appear in the drop-down menu to allow a single selection to open a recently edited project.
 
 ## OSC documentation
 - Owner: Amit, Roger
@@ -59,9 +63,9 @@ If checkbox is hard to implement, just replace "Floating View" with "□Column V
 ## Modules in general
 - Owner: Kristin + Amit
 - Requirement: 
-    - ❓ patching should work -- Try hooking up a player to Mixer input and then disconnecting it.
+    - 👍 patching should work -- Try hooking up a player to Mixer input and then disconnecting it.
     - 🔴 patching should be saved and should restore
-    - ❓ delete buttons should all work - make a new project. Create one of every module. Delete the modules one-by-one. Project will crash. (What did the Dalai Lama say to the hot dog vendor? "Make me one with everything." 😁)
+    - 👍 delete buttons should all work - make a new project. Create one of every module. Delete the modules one-by-one. Project will crash. (What did the Dalai Lama say to the hot dog vendor? "Make me one with everything." 😁)
 
 ## Delay
  - ⏳ (not able to completely test yet)
@@ -96,12 +100,12 @@ If checkbox is hard to implement, just replace "Floating View" with "□Column V
 
 ## Mixer
  - ⏳ (not able to completely test yet), 
- - ❓ Patching seems to be broken.
+ - 👍 Patching seems to be broken.
  - Owner: Kristin
- - 👍 No meters on inputs.
+ - 🔴 No meters on inputs.
 
 ## Speaker
- - ⏳ (not able to completely test yet), Patching seems to be broken.
+ - 👍 (not able to completely test yet), Patching seems to be broken.
  - Owner: Roger
  - Status: Good.
  - Audio Configuration: nothing required for Alpha, Ankit looking into what's possible within Web Audio. UPDATE: not much is possible. Probably we want to fix sample rate to 44100. Devices cannot be selected. One thing we could control is suggested latency. The semantics are implementation-dependent, so let's wait and see if we have any high-latency problems or low-latency glitches before trying to "fix" it with user control.
