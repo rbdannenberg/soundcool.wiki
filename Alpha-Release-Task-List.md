@@ -24,7 +24,7 @@ The following are what we decided are necessary for an initial release:
     - Project Editor GUI details (for floating mode):
         - 🔴 If we cannot fix floating mode, we don't need two modes for Alpha release, but one has to be good.
         - 🔴 Floating view has only a tiny drag icon you have to use. (And the drag behavior is different in the two views.)
-        - 🔴 Floating view editing region has strange behavior and a visible border. Maximum width should expand to width allowed by window. Region has big right margin (try dragging something to the far right.)
+        - 🔴 Floating view editing region has strange behavior and a visible border. Maximum width should expand to width allowed by window. Region has big right margin (try dragging something to the far right.) Nested scroll bars are strange.
     - Project Editor GUI details (for column mode):
         - 🔴 If we cannot fix column mode, we don't need two modes for Alpha release, but one has to be good.
         - 🔴 The top of columns could be aligned with the top of the window and the top of the module palette -- why the space at top?
