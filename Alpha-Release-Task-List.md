@@ -23,11 +23,11 @@ The following are what we decided are necessary for an initial release:
     - ❓ Projects page has "Export" button. Should we have an "Import" button? [in dropdown menu]
     - Project Editor GUI details (for floating mode):
         - 🔴 If we cannot fix floating mode, we don't need two modes for Alpha release, but one has to be good.
-        - 🔴 Floating view has only a tiny drag icon you have to use. (And the drag behavior is different in the two views.)
+        - ❓ Floating view has only a tiny drag icon you have to use. (And the drag behavior is different in the two views.)
         - 🔴 Floating view editing region has strange behavior and a visible border. Maximum width should expand to width allowed by window. Region has big right margin (try dragging something to the far right.) Nested scroll bars are strange.
     - Project Editor GUI details (for column mode):
         - 🔴 If we cannot fix column mode, we don't need two modes for Alpha release, but one has to be good.
-        - 🔴 The top of columns could be aligned with the top of the window and the top of the module palette -- why the space at top?
+        - ❓ The top of columns could be aligned with the top of the window and the top of the module palette -- why the space at top?
         - 👍 cannot expand vertically by much -- really unusable if you want a larger window
         - 👍 why do we have any panel at all instead of just using the main window where the icons are?
         - 👍 why can't this window be the entire browser window (except for the menu bar?) Can we make the window resize when you drag a module beyond the border? If not, let's just have a fixed sized window for Alpha, or one step better would be put a drag-able handle on the bottom of the window that you could use to make the edit area taller.
