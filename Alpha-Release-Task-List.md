@@ -20,7 +20,7 @@ The following are what we decided are necessary for an initial release:
       1. "**WARNING**: if you continue without saving your project, you will lose current changes."  and the buttons should say "Go back and save." (**Default**) and "Continue anyway". 
       2. Even better, the buttons could say "Save project" (**Default**), "Continue without saving", and "Go back", where "Save project" would "Go back" and "Project:Save" in one step.
       3. Option 3 is to use more conventional but clear options "Stay on Page" (**Default**) and "Leave Page", with matching words in the warning: "**WARNING**: if you leave this page without saving your project, you will lose current changes."
-    - Projects page has "Export" button. Should we have an "Import" button?
+    - ❓ Projects page has "Export" button. Should we have an "Import" button? [in dropdown menu]
     - Project Editor GUI details (for floating mode):
         - 🔴 If we cannot fix floating mode, we don't need two modes for Alpha release, but one has to be good.
         - 🔴 Floating view has only a tiny drag icon you have to use. (And the drag behavior is different in the two views.)
@@ -50,9 +50,9 @@ If checkbox is hard to implement, just replace "Floating View" with "□Column V
         - 👍 New -- creates an empty editor window
         - 👍 Open -- opens what is currently called "ProjectMenu," a list of projects with Actions choices of Edit, Share, Copy, and Delete
         - 👍 Save -- saves the current project from the editor. If user is not editing a saved project, the user is prompted for a name and description.
-        - 👿 Save As... -- prompts for a name and description (default to current name with " copy 1", " copy 2", etc. appended) and then saves under the new name.
+        - ❓ Save As... -- prompts for a name and description (default to current name with " copy 1", " copy 2", etc. appended) and then saves under the new name. 
         - 👍 Export -- allows user to download a .json representation of the project. This can be imported using the Import menu item.
-        - 👿 Import -- prompts to upload a .json file representation of a project and adds it to the list of projects. (Or else, remove for Alpha release)
+        - ❓ Import -- prompts to upload a .json file representation of a project and adds it to the list of projects. (Or else, remove for Alpha release) This seems to be already implemented in the 'sharing' dropdown menu.
         - 👍 Use Floating View/Use Column View -- changes the view mode to/from floating or columns. (works, but confusing labels)
         - 👿 It would be nice to have recent projects appear in the drop-down menu to allow a single selection to open a recently edited project.
 
