@@ -13,21 +13,23 @@ The following are what we decided are necessary for an initial release:
 - Owner: Amit
 - Requirements: 
     - Working Icons only
-    - 🔴 If you create a project without logging in, then log in, your project is deleted. That's just rude. Either
+    - 🔴 [This issue will probably be resolved when patches are saved and restored. The interface seems to do all the right things by saving your patch and allowing login or registration, but it looks like patches are not restored.] If you create a project without logging in, then log in, your project is deleted. That's just rude. Either
         - disable project creation unless you are logged in, OR
         - 💚 preserve project while unlogged-in user registers or logs in, then allow the project to be saved
     - 🔴(❓ - this doesn't seem to have changed at all and current behavior matches this report -RBD) Project is deleted if you move off the project edit page. That's rude. Require confirmation to exit the page if project has been modified. Current warning says "Leaving project editor..." -- of course I am, but so what?, then "Please don't forget to save" but options are OK (default, as in OK, I won't forget to save it, I assume you'll give me that opportunity) and Cancel (cancel what?). CHANGE TO: 
       1. "**WARNING**: if you continue without saving your project, you will lose current changes."  and the buttons should say "Go back and save." (**Default**) and "Continue anyway". 
       2. Even better, the buttons could say "Save project" (**Default**), "Continue without saving", and "Go back", where "Save project" would "Go back" and "Project:Save" in one step.
       3. Option 3 is to use more conventional but clear options "Stay on Page" (**Default**) and "Leave Page", with matching words in the warning: "**WARNING**: if you leave this page without saving your project, you will lose current changes."
-    - ❓ Projects page has "Export" button. Should we have an "Import" button? [in dropdown menu]
+    - 👍 Projects page has "Export" button. Should we have an "Import" button? [in dropdown menu]
     - Project Editor GUI details (for floating mode):
         - 🔴 If we cannot fix floating mode, we don't need two modes for Alpha release, but one has to be good.
-        - ❓ Floating view has only a tiny drag icon you have to use. (And the drag behavior is different in the two views.)
+        - 🔴 Floating view has only a tiny drag icon you have to use. (And the drag behavior is different in the two views: column view has the open hand icon where you can drag and anything that's not a control serves as a point you can drag; floating view must drag by the little arrows in the corner, and when you hover there you see an index finger icon instead of a hand icon.)
         - 🔴 Floating view editing region has strange behavior and a visible border. Maximum width should expand to width allowed by window. Region has big right margin (try dragging something to the far right.) Nested scroll bars are strange.
     - Project Editor GUI details (for column mode):
         - 🔴 If we cannot fix column mode, we don't need two modes for Alpha release, but one has to be good.
-        - ❓ The top of columns could be aligned with the top of the window and the top of the module palette -- why the space at top?
+        - ❓ The top of columns could be aligned with the top of the window and the top of the module palette -- why the space at top? Here's my suggestion:
+
+
         - 👍 cannot expand vertically by much -- really unusable if you want a larger window
         - 👍 why do we have any panel at all instead of just using the main window where the icons are?
         - 👍 why can't this window be the entire browser window (except for the menu bar?) Can we make the window resize when you drag a module beyond the border? If not, let's just have a fixed sized window for Alpha, or one step better would be put a drag-able handle on the bottom of the window that you could use to make the edit area taller.
@@ -55,6 +57,8 @@ If checkbox is hard to implement, just replace "Floating View" with "□Column V
         - ❓ Import -- prompts to upload a .json file representation of a project and adds it to the list of projects. (Or else, remove for Alpha release) This seems to be already implemented in the 'sharing' dropdown menu.
         - 👍 Use Floating View/Use Column View -- changes the view mode to/from floating or columns. (works, but confusing labels)
         - 👿 It would be nice to have recent projects appear in the drop-down menu to allow a single selection to open a recently edited project.
+    - 👿 Export patch: Instead of tabs, use 2 spaces in JSON
+    - 🔴 Project:New -- if you connect SignalGen to Speaker, make a sound, and select Project:New, the sound does not stop.
 
 ## OSC documentation
 - Owner: Amit, Roger
