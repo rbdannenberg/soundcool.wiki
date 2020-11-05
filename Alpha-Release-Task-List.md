@@ -13,7 +13,8 @@ The following are what we decided are necessary for an initial release:
 - Owner: Amit
 - Requirements: 
     - Working Icons only
-    - 🔴 [This issue will probably be resolved when patches are saved and restored. The interface seems to do all the right things by saving your patch and allowing login or registration, but it looks like patches are not restored.] If you create a project without logging in, then log in, your project is deleted. That's just rude. Either
+    - 🔴 Patches are not restored when projects are loaded or imported.
+    - 👍 If you create a project without logging in, then log in, your project is deleted. That's just rude. Either
         - disable project creation unless you are logged in, OR
         - 💚 preserve project while unlogged-in user registers or logs in, then allow the project to be saved
     - 🔴(❓ - this doesn't seem to have changed at all and current behavior matches this report -RBD) Project is deleted if you move off the project edit page. That's rude. Require confirmation to exit the page if project has been modified. Current warning says "Leaving project editor..." -- of course I am, but so what?, then "Please don't forget to save" but options are OK (default, as in OK, I won't forget to save it, I assume you'll give me that opportunity) and Cancel (cancel what?). CHANGE TO: 
@@ -28,8 +29,7 @@ The following are what we decided are necessary for an initial release:
     - Project Editor GUI details (for column mode):
         - 🔴 If we cannot fix column mode, we don't need two modes for Alpha release, but one has to be good.
         - ❓ The top of columns could be aligned with the top of the window and the top of the module palette -- why the space at top? Here's my suggestion:
-
-
+![layout pic](https://www.cs.cmu.edu/~rbd/public/images-for-github-wikis/sclayout.jpg)
         - 👍 cannot expand vertically by much -- really unusable if you want a larger window
         - 👍 why do we have any panel at all instead of just using the main window where the icons are?
         - 👍 why can't this window be the entire browser window (except for the menu bar?) Can we make the window resize when you drag a module beyond the border? If not, let's just have a fixed sized window for Alpha, or one step better would be put a drag-able handle on the bottom of the window that you could use to make the edit area taller.
@@ -52,12 +52,13 @@ If checkbox is hard to implement, just replace "Floating View" with "□Column V
         - 👍 New -- creates an empty editor window
         - 👍 Open -- opens what is currently called "ProjectMenu," a list of projects with Actions choices of Edit, Share, Copy, and Delete
         - 👍 Save -- saves the current project from the editor. If user is not editing a saved project, the user is prompted for a name and description.
-        - ❓ Save As... -- prompts for a name and description (default to current name with " copy 1", " copy 2", etc. appended) and then saves under the new name. 
+        - 👍 Save As... -- prompts for a name and description (default to current name with " copy 1", " copy 2", etc. appended) and then saves under the new name. 
         - 👍 Export -- allows user to download a .json representation of the project. This can be imported using the Import menu item.
-        - ❓ Import -- prompts to upload a .json file representation of a project and adds it to the list of projects. (Or else, remove for Alpha release) This seems to be already implemented in the 'sharing' dropdown menu.
+        - 👍 Import -- prompts to upload a .json file representation of a project and adds it to the list of projects. (Or else, remove for Alpha release) This seems to be already implemented in the 'sharing' dropdown menu.
         - 👍 Use Floating View/Use Column View -- changes the view mode to/from floating or columns. (works, but confusing labels)
         - 👿 It would be nice to have recent projects appear in the drop-down menu to allow a single selection to open a recently edited project.
     - 👿 Export patch: Instead of tabs, use 2 spaces in JSON
+    - 👿 Patches need to keep track of when changes happen so that you don't get warnings about unsaved patches if you haven't changed anything and therefore it's already saved.
     - 🔴 Project:New -- if you connect SignalGen to Speaker, make a sound, and select Project:New, the sound does not stop.
 
 ## OSC documentation
