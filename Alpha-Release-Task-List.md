@@ -13,6 +13,8 @@ The following are what we decided are necessary for an initial release:
 - Owner: Amit
 - Requirements: 
     - Working Icons only
+    - 👿 Display the name of the current project, maybe to the left of the current user ID
+    - 👿 Current user is a menu, but Edit Profile item is (always?) grayed out and inactive.
     - 🔴 Patches are not restored when projects are loaded or imported.
     - 👍 If you create a project without logging in, then log in, your project is deleted. That's just rude. Either
         - disable project creation unless you are logged in, OR
