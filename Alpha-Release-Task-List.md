@@ -63,6 +63,7 @@ If checkbox is hard to implement, just replace "Floating View" with "□Column V
         - 👿 It would be nice to have recent projects appear in the drop-down menu to allow a single selection to open a recently edited project.
     - 👿 Export patch: Instead of tabs, use 2 spaces in JSON
     - 👿 Patches need to keep track of when changes happen so that you don't get warnings about unsaved patches if you haven't changed anything and therefore it's already saved.
+    - 🔴 Project:New -- does not work. Go to Projects page. Click Start New Project button. Create a Player. Select Project::New menu item. Expected: "you are leaving this page" dialog, followed by blank screen. Observed: No dialog, Player is still in the edit window.
     - 🔴 Project:New -- if you connect SignalGen to Speaker, make a sound, and select Project:New, the sound does not stop.
 
 ## OSC documentation
