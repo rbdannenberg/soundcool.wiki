@@ -28,12 +28,14 @@ The following are what we decided are necessary for an initial release:
         - 🔴 If we cannot fix floating mode, we don't need two modes for Alpha release, but one has to be good.
         - 🔴 Floating view has only a tiny drag icon you have to use. (And the drag behavior is different in the two views: column view has the open hand icon where you can drag and anything that's not a control serves as a point you can drag; floating view must drag by the little arrows in the corner, and when you hover there you see an index finger icon instead of a hand icon.)
         - 🔴 Floating view editing region has strange behavior and a visible border. Maximum width should expand to width allowed by window. Region has big right margin (try dragging something to the far right.) Nested scroll bars are strange.
+        - 🔴 Repositioning: Create a module. Create a new module to the right of the first. Delete the first. The second module repositions to the left. Expected behavior: modules do not move when you delete another module.
     - Project Editor GUI details (for column mode):
         - 🔴 If we cannot fix column mode, we don't need two modes for Alpha release, but one has to be good.
         - 🔴 The top of columns could be aligned with the top of the window and the top of the module palette -- why the space at top? Here's my suggestion:\
 ![layout pic](https://www.cs.cmu.edu/~rbd/public/images-for-github-wikis/sclayout.jpg)\
 but here's what it looks like now:\
 ![layout pic 2](https://www.cs.cmu.edu/~rbd/public/images-for-github-wikis/sclayout2.jpg).
+        - 🔴 Repositioning: Create a speaker. Create a Player. Save. Exit and reopen project from Projects screen. Observed: Player is on top. Expected: Speaker is on top the way it was originally created and saved.
         - 👍 cannot expand vertically by much -- really unusable if you want a larger window
         - 👍 why do we have any panel at all instead of just using the main window where the icons are?
         - 👍 why can't this window be the entire browser window (except for the menu bar?) Can we make the window resize when you drag a module beyond the border? If not, let's just have a fixed sized window for Alpha, or one step better would be put a drag-able handle on the bottom of the window that you could use to make the edit area taller.
@@ -61,14 +63,32 @@ If checkbox is hard to implement, just replace "Floating View" with "□Column V
         - 👍 Import -- prompts to upload a .json file representation of a project and adds it to the list of projects. (Or else, remove for Alpha release) This seems to be already implemented in the 'sharing' dropdown menu.
         - 👍 Use Floating View/Use Column View -- changes the view mode to/from floating or columns. (works, but confusing labels)
         - 👿 It would be nice to have recent projects appear in the drop-down menu to allow a single selection to open a recently edited project.
-    - 👿 Export patch: Instead of tabs, use 2 spaces in JSON
-    - 👿 Patches need to keep track of when changes happen so that you don't get warnings about unsaved patches if you haven't changed anything and therefore it's already saved.
-    - 🔴 Project:New -- does not work. Go to Projects page. Click Start New Project button. Create a Player. Select Project::New menu item. Expected: "you are leaving this page" dialog, followed by blank screen. Observed: No dialog, Player is still in the edit window.
-    - 🔴 Project:New -- if you connect SignalGen to Speaker, make a sound, and select Project:New, the sound does not stop.
+        - 👿 Export patch: Instead of tabs, use 2 spaces in JSON
+        - 👿 Patches need to keep track of when changes happen so that you don't get warnings about unsaved patches if you haven't changed anything and therefore it's already saved.
+        - 🔴 Project:New -- does not work. Go to Projects page. Click Start New Project button. Create a Player. Select Project::New menu item. Expected: "you are leaving this page" dialog, followed by blank screen. Observed: No dialog, Player is still in the edit window.
+        - 🔴 Project:New -- if you connect SignalGen to Speaker, make a sound, and select Project:New, the sound does not stop.
+        - 🔴 Project:Save As -- create a new project. Create a simple patch. Project::Save As. Dialog says "Create New Project" but we are "saving as" (should not change terminology given to user). Fill in name and description. Click "Create" (but this should be "Save"). Dialog pops up: "Stay on Page" or "Leave Page" (no dialog should be given here). Click Stay on Page and bad things happen.
+        - 👿 Project:Save As: If you save as in floating mode, you return to the editor in column mode.
+        - 👿 Modules are numbered sequentially, so if you create S1, S2, S3, S4, delete S1 and create a new one, it gets numbered S5 instead of reusing S1. Each class of module should pick the first available integer for each new instance.
+    - Sounds
+        - 👿 You cannot upload .aiff files
+        - 👿 You can upload .aif files (same as .aiff, but different extension), but the sound will not play.
+        - 👿 Connect a player to a speaker. Hover over Speaker In button. Player dims to indicate connection. Click on Speaker In button. Connection is broken upon mouse up event. Move mouse away from Speaker In button. Player is still dim. Expected behavior: On mouse up event, connection is broken and the Player display is restored to normal (bright) look.
 
 ## OSC documentation
 - Owner: Amit, Roger
-- 🔴 OSC does not seem to work now. See also Issue #84 for additional work.
+- 👍 OSC does not seem to work now. See also Issue #84 for additional work.
+- 🔴 We need a new facility for performances:
+    1. Requirements:
+        1. performances are named and owned by the creator
+        2. creator can enable others to join the performance
+        3. performers can select a single current performance to determine what control messages to receive
+        4. There is a default performance called "Personal" that is only for single users (so there is one per account) and cannot be shared, created, or destroyed. You are automatically "in" the Personal performance unless you select another one.
+        5. This cannot be done with OSC, right? We need to implement a replacement for the Soundcool App using HTML+JS and 
+           supporting logins and performance selection.
+        6. Maybe for connections, instead of port numbers (which would no longer name actual ports) we should just name objects, e.g. "SamplePlayer1", "SignalGen2", etc. It would be tempting to use simple names, S1, S2, ..., but we have some naming problems: SamplePlayer and SignalGen and Speaker use "S", in the future, more conflicts are likely, especially with video modules.
+    2. Design: GUI, Database, Mobile Web App, and code design
+    3. Implementation
 
 ## Modules in general
 - Owner: Kristin + Amit
@@ -100,8 +120,7 @@ If checkbox is hard to implement, just replace "Floating View" with "□Column V
  - ⏳ (not able to completely test yet)
 
 ## Transposer
- - ⏳ (not able to completely test yet)
- - I think there are some poppings (when tried with audio), but not sure if it's expected since there are grains we are operating on. 
+ - 🔴 Connect SignalGen (sinusoid, 440hz) to Transposer. Connect Transposer to Speaker and Oscilloscope. Result: obvious popping. Expected: Since every grain is smoothed, there should be no popping.
 
 ## Player
  - ⏳ (not able to completely test yet)
