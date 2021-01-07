@@ -30,8 +30,9 @@ The following are what we decided are necessary for an initial release:
         - 🔴 Floating view editing region has strange behavior and a visible border. Maximum width should expand to width allowed by window. Region has big right margin (try dragging something to the far right.) Nested scroll bars are strange.
     - Project Editor GUI details (for column mode):
         - 🔴 If we cannot fix column mode, we don't need two modes for Alpha release, but one has to be good.
-        - ❓ The top of columns could be aligned with the top of the window and the top of the module palette -- why the space at top? Here's my suggestion:
-![layout pic](https://www.cs.cmu.edu/~rbd/public/images-for-github-wikis/sclayout.jpg)
+        - 🔴 The top of columns could be aligned with the top of the window and the top of the module palette -- why the space at top? Here's my suggestion:
+![layout pic](https://www.cs.cmu.edu/~rbd/public/images-for-github-wikis/sclayout.jpg) but here's what it looks like now:
+![layout pic 2](https://www.cs.cmu.edu/~rbd/public/images-for-github-wikis/sclayout2.jpg).
         - 👍 cannot expand vertically by much -- really unusable if you want a larger window
         - 👍 why do we have any panel at all instead of just using the main window where the icons are?
         - 👍 why can't this window be the entire browser window (except for the menu bar?) Can we make the window resize when you drag a module beyond the border? If not, let's just have a fixed sized window for Alpha, or one step better would be put a drag-able handle on the bottom of the window that you could use to make the edit area taller.
