@@ -3,26 +3,16 @@ I am doing some detailed tests for saving/loading patching upon Roger's request.
 ## Test 1: Unit tests: Each module with speaker
  -> Connect each module with speaker and save, then restore the project and ensure the audio object is functioning properly.
 
-👍 Player - speaker
-
-👿 SamplePlayer - speaker: patching is restored but the previously loaded sound is not ready to play. In Player the behavior is different, after restoring the patching the sound loaded from last time can be played immediately by clicking play button. 
-
-👍 Mixer - speaker
-
-👍 Delay - speaker
-
-👍 Transposer - speaker
-
-👍 Pan - speaker
-
-👿 Oscilloscope - signalgen: patching is restored but it seems like the oscilloscope doesn't start immediately. You'll have to reselect a signal type and the oscilloscope will show. 
-
-👍 Spectroscope - signalgen: different from above, spectroscope shows immediately. 
-
-👍 Signalgen - speaker
-
-🔴 Gransynth - signalgen: gransynth is broken and thus not available to test.
-
+👍 Player - speaker  
+👿 SamplePlayer - speaker: patching is restored but the previously loaded sound is not ready to play. In Player the behavior is different, after restoring the patching the sound loaded from last time can be played immediately by clicking play button.   
+👍 Mixer - speaker  
+👍 Delay - speaker  
+👍 Transposer - speaker  
+👍 Pan - speaker  
+👿 Oscilloscope - signalgen: patching is restored but it seems like the oscilloscope doesn't start immediately. You'll have to reselect a signal type and the oscilloscope will show.   
+👍 Spectroscope - signalgen: different from above, spectroscope shows immediately.   
+👍 Signalgen - speaker  
+🔴 Gransynth - signalgen: gransynth is broken and thus not available to test.  
 👿 Directinput - speaker: Directinput doesn't start immediately (can't see sounds in meter bar). After some editing on the project it becomes active. 
 
 
@@ -31,8 +21,10 @@ I am doing some detailed tests for saving/loading patching upon Roger's request.
 
 
 ## Test 3: Long connection, 5+ modules in sequence
-Player -> Transposer -> Pan -> Delay -> Speaker
-                                     -> Oscilloscope
+
+Player -> Transposer -> Pan -> Delay -> Speaker    
+............................................................. -> Oscilloscope  
+
 
 👿 Each of the functionality in the middle are restored. However, the 2 fan-outs from the delay doesn't gets restored, only the oscilloscope is connected to delay. Maybe we forgot about the multi fan-out case. 
  
