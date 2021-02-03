@@ -40,12 +40,9 @@ Player -> Transposer -> Pan -> Delay -> Speaker
 
 
 ## Test 5: Saving while playing, saving while recording
- -> For sound-generating modules (Signalgen, Player, Sampleplayer), save the project when the sound is streaming out. 
-
-👍 Signalgen - speaker: Sound comes out immediately and streams like before upon loading. 
-
-👍 Player - speaker: After loading player is automatically in stopped state, so no sound unless you click start again, which is reasonable. 
-
+ -> For sound-generating modules (Signalgen, Player, Sampleplayer), save the project when the sound is streaming out.   
+👍 Signalgen - speaker: Sound comes out immediately and streams like before upon loading.   
+👍 Player - speaker: After loading player is automatically in stopped state, so no sound unless you click start again, which is reasonable.   
 👿 Sampleplayer - speaker: No sound comes out and you also have to reselect the file. 
 
 
