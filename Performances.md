@@ -1,5 +1,7 @@
 # This page is about collaborative performance support.
 
+See also: [Performance Parameter Change and Race Conditions](Performance-Parameter-Change-Race-Conditions)
+
 A performance will be opened in a window similar to the project editor, but with some GUI difference (maybe a background color) indicating we are in “performing mode” instead of “project editing mode.” 
 
 Since the goal is to perform instead of edit, the performance should NOT be edited (but there is no lock to prevent it). The module parameters can be changed via OSC. After a performance, no changes will be saved (next time it’s still going to be opened in the initial, default setting). 
