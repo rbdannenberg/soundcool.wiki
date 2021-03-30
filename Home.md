@@ -10,5 +10,6 @@ Welcome to the soundcool wiki!
 * [Modules Status Table](Modules-Status-Table) - keeping track of who is doing what
 * [Alpha Release Task List](Alpha-Release-Task-List) - what are we doing now, and who is doing it?
 * [Regression Tests/Procedures](Regression-tests) - what crashes or used to crash Soundcool. Tests to perform before release.
+* [Performances](Performances) - support for collaborative performances
 
 
