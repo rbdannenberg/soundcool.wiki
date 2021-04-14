@@ -13,15 +13,13 @@ Two methods are:
 
 We should try method 2. We already store graphs in a simplified representation (JSON), and since this is everything that we store, it is exactly the right place to check for any changes that will be significant. 
 
-Here is what a simple project looks like as JSON:
+Here is what a simple project looks like as JSON (after some reformatting to reduce the number of lines):
 ```
-{
-	"projectName": "test",
+{	"projectName": "test",
 	"projectDescription": "",
 	"blocks": {
 		"bs": [
-			{
-				"typeName": "SamplePlayer",
+			{	"typeName": "SamplePlayer",
 				"id": 1,
 				"typeId": 1,
 				"name": "S1",
@@ -29,57 +27,17 @@ Here is what a simple project looks like as JSON:
 				"collapse": true,
 				"audioObj": {},
 				"inNode": [],
-				"outNode": [
-					[
-						"S1",
-						2,
-						"0",
-						0
-					]
-				],
+				"outNode": [["S1", 2, "0", 0]],
 				"color": "#e5777d",
 				"inDisabled": true,
 				"osc": false,
-				"inDisableds": [
-					true,
-					true,
-					true,
-					true,
-					true,
-					true,
-					true,
-					true,
-					true,
-					true
-				],
+				"inDisableds": [true, true, true, true, true, true, true, true, true, true],
 				"random": false,
 				"loop": false,
 				"speed": 1,
 				"reversed": false,
-				"playings": [
-					false,
-					false,
-					false,
-					false,
-					false,
-					false,
-					false,
-					false,
-					false,
-					false
-				],
-				"files": [
-					null,
-					null,
-					null,
-					null,
-					null,
-					null,
-					null,
-					null,
-					null,
-					null
-				],
+				"playings": [false, false, false, false, false, false, false, false, false, false],
+				"files": [null, null, null, null, null, null, null, null, null, null],
 				"masterVolume": 100
 			},
 			{
@@ -90,13 +48,7 @@ Here is what a simple project looks like as JSON:
 				"givenName": "Speaker",
 				"collapse": true,
 				"audioObj": {},
-				"inNode": [
-					[
-						"S1",
-						1,
-						"0"
-					]
-				],
+				"inNode": [["S1", 1, "0"]],
 				"outNode": [],
 				"color": "#f0fec7",
 				"renderRate": 100,
@@ -110,3 +62,7 @@ Here is what a simple project looks like as JSON:
 	}
 }
 ```
+When the project page is opened, save the JSON string as `originalProject`. If the user saves the project, update `orginalProject` to hold the JSON that is saved. So `currentProject` is exactly whatever is currently saved in the database. 
+
+When the user is about to exit the editor, create a new JSON string `currentProject` (which would be the string to save if the user wants to save it). Then compare `originalProject` to `currentProject`. I worry that the order of fields and objects (which is pretty arbitrary) might change: Normally, it is more reliable to compare actual structures than to compare string representations of structures because strings might contain arbitrary ID numbers or list sets of things in arbitrary order. However, I think we can get away with simple string compares. At least we try comparing strings, and if we find that there are "false positives" where there are meaningless string differences, we can then implement a more robust "project compare" function that gets it right.
+
