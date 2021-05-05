@@ -73,7 +73,7 @@ If checkbox is hard to implement, just replace "Floating View" with "□Column V
     - Sounds
         - 👿 You cannot upload .aiff files
         - 👿 You can upload .aif files (same as .aiff, but different extension), but the sound will not play.
-        - 👿 Connect a player to a speaker. Hover over Speaker In button. Player dims to indicate connection. Click on Speaker In button. Connection is broken upon mouse up event. Move mouse away from Speaker In button. Player is still dim. Expected behavior: On mouse up event, connection is broken and the Player display is restored to normal (bright) look.
+        - 👍 Connect a player to a speaker. Hover over Speaker In button. Player dims to indicate connection. Click on Speaker In button. Connection is broken upon mouse up event. Move mouse away from Speaker In button. Player is still dim. Expected behavior: On mouse up event, connection is broken and the Player display is restored to normal (bright) look.
 
 ## OSC documentation
 - Owner: Amit, Roger
