@@ -134,8 +134,8 @@ IMO a script to automatically clean and update the database is necessary.
 - Owner: Roger
 - 👍 Status: Roger wants to test and review documentation. Maybe we're done.
 
-## Already done 
- # Screen Layout
+# Already done 
+ ## Screen Layout
     - 👍 If you create a project without logging in, then log in, your project is deleted. That's just rude. Either
         - disable project creation unless you are logged in, OR
         - 💚 preserve project while unlogged-in user registers or logs in, then allow the project to be saved
@@ -157,8 +157,8 @@ If checkbox is hard to implement, just replace "Floating View" with "□Column V
     - 👍 When I put speaker at the top of column, gransynth below it, and connect gransynth to speaker, they swapped places(!)
     - 👍 I got two tooltips for the same icon to appear at the same time in different font sizes. Might be related to changing from column mode to floating view and back.
 
-    - Project Menu Requirements:
-    - Projects tab should open a drop-down menu:
+  - Project Menu Requirements:
+  - Projects tab should open a drop-down menu:
     - 👍 New -- creates an empty editor window
     - 👍 Open -- opens what is currently called "ProjectMenu," a list of projects with Actions choices of Edit, Share, Copy, and Delete
     - 👍 Save -- saves the current project from the editor. If user is not editing a saved project, the user is prompted for a name and description.
@@ -166,4 +166,5 @@ If checkbox is hard to implement, just replace "Floating View" with "□Column V
     - 👍 Export -- allows user to download a .json representation of the project. This can be imported using the Import menu item.
     - 👍 Import -- prompts to upload a .json file representation of a project and adds it to the list of projects. (Or else, remove for Alpha release) This seems to be already implemented in the 'sharing' dropdown menu.
     - 👍 Use Floating View/Use Column View -- changes the view mode to/from floating or columns. (works, but confusing labels)
+  - Sounds
     - 👍 Connect a player to a speaker. Hover over Speaker In button. Player dims to indicate connection. Click on Speaker In button. Connection is broken upon mouse up event. Move mouse away from Speaker In button. Player is still dim. Expected behavior: On mouse up event, connection is broken and the Player display is restored to normal (bright) look.
