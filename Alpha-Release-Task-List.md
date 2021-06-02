@@ -133,7 +133,7 @@ IMO a script to automatically clean and update the database is necessary.
 
 # Already done 
  ## Screen Layout
-   -General
+   - General
     - 👍 If you create a project without logging in, then log in, your project is deleted. That's just rude. Either
         - disable project creation unless you are logged in, OR
         - 💚 preserve project while unlogged-in user registers or logs in, then allow the project to be saved
