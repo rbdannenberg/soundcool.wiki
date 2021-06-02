@@ -47,7 +47,6 @@ but here's what it looks like now:\
 
 ## OSC documentation
 - Owner: Amit, Roger
-- 👍 OSC does not seem to work now. See also Issue #84 for additional work.
 - 🔴 We need a new facility for performances:
     1. Requirements:
         1. performances are named and owned by the creator
@@ -63,10 +62,8 @@ but here's what it looks like now:\
 ## Modules in general
 - Owner: Kristin + Amit
 - Requirement: 
-    - 👍 patching should work -- Try hooking up a player to Mixer input and then disconnecting it.
     - 🔴 patching should be saved and should restore
         - See Jorge's email 6:21AM ET Oct 5 for more things to test.
-    - 👍 delete buttons should all work - make a new project. Create one of every module. Delete the modules one-by-one. Project will crash. (What did the Dalai Lama say to the hot dog vendor? "Make me one with everything." 😁)
 
 ## Delay
  - ⏳ (not able to completely test yet)
@@ -169,3 +166,10 @@ If checkbox is hard to implement, just replace "Floating View" with "□Column V
     - 👍 Use Floating View/Use Column View -- changes the view mode to/from floating or columns. (works, but confusing labels)
   - Sounds
     - 👍 Connect a player to a speaker. Hover over Speaker In button. Player dims to indicate connection. Click on Speaker In button. Connection is broken upon mouse up event. Move mouse away from Speaker In button. Player is still dim. Expected behavior: On mouse up event, connection is broken and the Player display is restored to normal (bright) look.
+
+ ## OSC documentation
+    - 👍 OSC does not seem to work now. See also Issue #84 for additional work.
+
+ ## Modules in general
+    - 👍 patching should work -- Try hooking up a player to Mixer input and then disconnecting it.
+    - 👍 delete buttons should all work - make a new project. Create one of every module. Delete the modules one-by-one. Project will crash. (What did the Dalai Lama say to the hot dog vendor? "Make me one with everything." 😁)
