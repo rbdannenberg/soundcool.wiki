@@ -168,6 +168,7 @@ If checkbox is hard to implement, just replace "Floating View" with "□Column V
     - 👍 Connect a player to a speaker. Hover over Speaker In button. Player dims to indicate connection. Click on Speaker In button. Connection is broken upon mouse up event. Move mouse away from Speaker In button. Player is still dim. Expected behavior: On mouse up event, connection is broken and the Player display is restored to normal (bright) look.
 
  ## OSC documentation
+
     - 👍 OSC does not seem to work now. See also Issue #84 for additional work.
 
  ## Modules in general
