@@ -134,13 +134,13 @@ IMO a script to automatically clean and update the database is necessary.
 # Already done 
  ## Screen Layout
 
-    - 👍 If you create a project without logging in, then log in, your project is deleted. That's just rude. Either
+   - 👍 If you create a project without logging in, then log in, your project is deleted. That's just rude. Either
         - disable project creation unless you are logged in, OR
         - 💚 preserve project while unlogged-in user registers or logs in, then allow the project to be saved
-    - 👍 Projects page has "Export" button. Should we have an "Import" button? [in dropdown menu]
-    - 👍 cannot expand vertically by much -- really unusable if you want a larger window
-    - 👍 why do we have any panel at all instead of just using the main window where the icons are?
-    - 👍 why can't this window be the entire browser window (except for the menu bar?) Can we make the window resize when you drag a module beyond the border? If not, let's just have a fixed sized window for Alpha, or one step better would be put a drag-able handle on the bottom of the window that you could use to make the edit area taller.
+   - 👍 Projects page has "Export" button. Should we have an "Import" button? [in dropdown menu]
+   - 👍 cannot expand vertically by much -- really unusable if you want a larger window
+   - 👍 why do we have any panel at all instead of just using the main window where the icons are?
+   - 👍 why can't this window be the entire browser window (except for the menu bar?) Can we make the window resize when you drag a module beyond the border? If not, let's just have a fixed sized window for Alpha, or one step better would be put a drag-able handle on the bottom of the window that you could use to make the edit area taller.
     - 👍 Column view has large margins between modules.
     - 👍 Column view: columns disappear if you make the window narrower with no scroll bar to find them.
     - 👍 Icons at the top left (currently not at the top).
@@ -171,5 +171,5 @@ If checkbox is hard to implement, just replace "Floating View" with "□Column V
    - 👍 OSC does not seem to work now. See also Issue #84 for additional work.
 
  ## Modules in general
-    - 👍 patching should work -- Try hooking up a player to Mixer input and then disconnecting it.
-    - 👍 delete buttons should all work - make a new project. Create one of every module. Delete the modules one-by-one. Project will crash. (What did the Dalai Lama say to the hot dog vendor? "Make me one with everything." 😁)
+   - 👍 patching should work -- Try hooking up a player to Mixer input and then disconnecting it.
+   - 👍 delete buttons should all work - make a new project. Create one of every module. Delete the modules one-by-one. Project will crash. (What did the Dalai Lama say to the hot dog vendor? "Make me one with everything." 😁)
