@@ -133,27 +133,26 @@ IMO a script to automatically clean and update the database is necessary.
 
 # Already done 
  ## Screen Layout
-   - General
-    - 👍 If you create a project without logging in, then log in, your project is deleted. That's just rude. Either
+   - 👍 If you create a project without logging in, then log in, your project is deleted. That's just rude. Either
         - disable project creation unless you are logged in, OR
         - 💚 preserve project while unlogged-in user registers or logs in, then allow the project to be saved
-    - 👍 Projects page has "Export" button. Should we have an "Import" button? [in dropdown menu]
-    - 👍 cannot expand vertically by much -- really unusable if you want a larger window
-    - 👍 why do we have any panel at all instead of just using the main window where the icons are?
-    - 👍 why can't this window be the entire browser window (except for the menu bar?) Can we make the window resize when you drag a module beyond the border? If not, let's just have a fixed sized window for Alpha, or one step better would be put a drag-able handle on the bottom of the window that you could use to make the edit area taller.
-    - 👍 Column view has large margins between modules.
-    - 👍 Column view: columns disappear if you make the window narrower with no scroll bar to find them.
-    - 👍 Icons at the top left (currently not at the top).
-    - 👍 Tooltips float off screen -- especially bad for icons on the left edge of screen.
-    - 👍 Many icons are for modules that are not implemented. Need to remove non-functional icons. See Alpha Release Modules for list of modules: https://github.com/rbdannenberg/soundcool/wiki/Modules-Status-Table
-    - 👍 "About Us" needs work. Every name has "description" below it. Not sure what our roles should be, but let's fix it.
-    - 👍 GranSynth module minimize, close and out buttons are in the wrong places.
-    - 👍 SignalGen module minimize causes a crash: Create Signalgen. Create Player. Create Speaker. Minimize Signalgen. Minimize Speaker. Delete Speaker. Click Signalgen minimize button. This should maximize the Signalgen, but instead, the project editor crashes.
-    - 👍 Project Menu: Change "Floating view: On" to "Column View"; change "Floating View: Off" to "Floating View" (OK, thanks for implementing what I asked for, but it still seems wrong. I think we need something like "[ ] Column View" with a clear checkbox that is checked when in column view. If checkbox is hard to implement, just replace "Floating View" with "□Column View" and replace "Column View" with "✔Column View" (Maybe you can find better characters -- I was looking for just an empty box and a matching box with an X or check.)
+   - 👍 Projects page has "Export" button. Should we have an "Import" button? [in dropdown menu]
+   - 👍 cannot expand vertically by much -- really unusable if you want a larger window
+   - 👍 why do we have any panel at all instead of just using the main window where the icons are?
+   - 👍 why can't this window be the entire browser window (except for the menu bar?) Can we make the window resize when you drag a module beyond the border? If not, let's just have a fixed sized window for Alpha, or one step better would be put a drag-able handle on the bottom of the window that you could use to make the edit area taller.
+   - 👍 Column view has large margins between modules.
+   - 👍 Column view: columns disappear if you make the window narrower with no scroll bar to find them.
+   - 👍 Icons at the top left (currently not at the top).
+   - 👍 Tooltips float off screen -- especially bad for icons on the left edge of screen.
+   - 👍 Many icons are for modules that are not implemented. Need to remove non-functional icons. See Alpha Release Modules for list of modules: https://github.com/rbdannenberg/soundcool/wiki/Modules-Status-Table
+   - 👍 "About Us" needs work. Every name has "description" below it. Not sure what our roles should be, but let's fix it.
+   - 👍 GranSynth module minimize, close and out buttons are in the wrong places.
+   - 👍 SignalGen module minimize causes a crash: Create Signalgen. Create Player. Create Speaker. Minimize Signalgen. Minimize Speaker. Delete Speaker. Click Signalgen minimize button. This should maximize the Signalgen, but instead, the project editor crashes.
+   - 👍 Project Menu: Change "Floating view: On" to "Column View"; change "Floating View: Off" to "Floating View" (OK, thanks for implementing what I asked for, but it still seems wrong. I think we need something like "[ ] Column View" with a clear checkbox that is checked when in column view. If checkbox is hard to implement, just replace "Floating View" with "□Column View" and replace "Column View" with "✔Column View" (Maybe you can find better characters -- I was looking for just an empty box and a matching box with an X or check.)
 If checkbox is hard to implement, just replace "Floating View" with "□Column View" and replace "Column View" with "✔Column View" (Maybe you can find better characters -- I was looking for just an empty box and a matching box with an X or check.) [consider X and ✔ to be equivalent -- right now you can switch from X to ✔ but that's very confusing and non-standard]
-    - 👍 Why is Soundcool icon not on the far left?
-    - 👍 When I put speaker at the top of column, gransynth below it, and connect gransynth to speaker, they swapped places(!)
-    - 👍 I got two tooltips for the same icon to appear at the same time in different font sizes. Might be related to changing from column mode to floating view and back.
+   - 👍 Why is Soundcool icon not on the far left?
+   - 👍 When I put speaker at the top of column, gransynth below it, and connect gransynth to speaker, they swapped places(!)
+   - 👍 I got two tooltips for the same icon to appear at the same time in different font sizes. Might be related to changing from column mode to floating view and back.
 
   - Project Menu Requirements:
   - Projects tab should open a drop-down menu:
