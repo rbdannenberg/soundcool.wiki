@@ -14,12 +14,9 @@ The following are what we decided are necessary for an initial release:
 - Requirements: 
     - Working Icons only
 
-    - 👿 Edit Profile has been created, but it is needed to update the API in order to let users change their settings
+    - 👿 Edit Profile has been created, but it is needed to update the API in order to let users change their settings.
+    - 👿 Local project is displayed in the Recent Projects at the beginning. When there is more than 3 projects it isn't.
     - 🔴 Patches are not restored when projects are loaded or imported.
-    - 🔴 If you move off a project page, it says "**WARNING**: you are leaving the project editor. If you leave now, you can resume the current progress in Projects -> Resume Local Project, or you can stay on the current page and save." But:
-      1. You get this message even if you save. Should only get warning if there are changes.
-      2. If you make changes an leave, your changes are not stored and Resume Local Project does not work.
-      3. "Local Project" shows up a a recent project, but it is not listed on the complete list of projects. Let's make this rule: the last project on the project editor is always saved as the Local Project, which you can get to by clicking on "Resume Local Project." It can be called Local Project internally, but aside from the "Resume Local Project" button, users should not see it anywhere.
     - Project Editor GUI details (for floating mode):
         - 🔴 If we cannot fix floating mode, we don't need two modes for Alpha release, but one has to be good.
         - 🔴 Floating view has only a tiny drag icon you have to use. (And the drag behavior is different in the two views: column view has the open hand icon where you can drag and anything that's not a control serves as a point you can drag; floating view must drag by the little arrows in the corner, and when you hover there you see an index finger icon instead of a hand icon.)
@@ -143,6 +140,10 @@ IMO a script to automatically clean and update the database is necessary.
    - 👍 Icons at the top left (currently not at the top).
    - 👍 Modules are numbered sequentially, so if you create S1, S2, S3, S4, delete S1 and create a new one, it gets numbered S5 instead of reusing S1. Each class of module should pick the first available integer for each new instance.
    - 👍 Patches need to keep track of when changes happen so that you don't get warnings about unsaved patches if you haven't changed anything and therefore it's already saved.
+   - 👍 If you move off a project page, it says "**WARNING**: you are leaving the project editor. If you leave now, you can resume the current progress in Projects -> Resume Local Project, or you can stay on the current page and save." But:
+      1. You get this message even if you save. Should only get warning if there are changes.
+      2. If you make changes an leave, your changes are not stored and Resume Local Project does not work.
+      3. "Local Project" shows up a a recent project, but it is not listed on the complete list of projects. Let's make this rule: the last project on the project editor is always saved as the Local Project, which you can get to by clicking on "Resume Local Project." It can be called Local Project internally, but aside from the "Resume Local Project" button, users should not see it anywhere.
    - 👍 Tooltips float off screen -- especially bad for icons on the left edge of screen.
    - 👍 Many icons are for modules that are not implemented. Need to remove non-functional icons. See Alpha Release Modules for list of modules: https://github.com/rbdannenberg/soundcool/wiki/Modules-Status-Table
    - 👍 "About Us" needs work. Every name has "description" below it. Not sure what our roles should be, but let's fix it.
