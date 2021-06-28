@@ -37,6 +37,7 @@ but here's what it looks like now:\
         - 👿 Projects: Configuration. Default View determines the view no matter how it was saved.
     - Sounds
         - 👿 You can upload .aif files (same as .aiff, but different extension), but the sound will not play.
+        - 👿 You can add online sounds (YouTube for example) but the sound will not play.
 
 ## OSC documentation
 - Owner: Amit, Roger
