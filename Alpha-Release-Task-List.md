@@ -31,7 +31,6 @@ The following are what we decided are necessary for an initial release:
 ![layout pic](https://www.cs.cmu.edu/~rbd/public/images-for-github-wikis/sclayout.jpg)\
 but here's what it looks like now:\
 ![layout pic 2](https://www.cs.cmu.edu/~rbd/public/images-for-github-wikis/sclayout2.jpg).
-        - 🔴 Repositioning: Create a speaker. Create a Player. Save. Exit and reopen project from Projects screen. Observed: Player is on top. Expected: Speaker is on top the way it was originally created and saved.
         
         - 👿 It would be nice to have recent projects appear in the drop-down menu to allow a single selection to open a recently edited project.
         - 👿 Export patch: Instead of tabs, use 2 spaces in JSON
@@ -136,6 +135,7 @@ IMO a script to automatically clean and update the database is necessary.
    - 👍 If you create a project without logging in, then log in, your project is deleted. That's just rude. Either
         - disable project creation unless you are logged in, OR
         - 💚 preserve project while unlogged-in user registers or logs in, then allow the project to be saved
+   - 👍 Repositioning: Create a speaker. Create a Player. Save. Exit and reopen project from Projects screen. Observed: Player is on top. Expected: Speaker is on top the way it was originally created and saved.
    - 👍 Projects page has "Export" button. Should we have an "Import" button? [in dropdown menu]
    - 👍 cannot expand vertically by much -- really unusable if you want a larger window
    - 👍 why do we have any panel at all instead of just using the main window where the icons are?
