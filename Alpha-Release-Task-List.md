@@ -13,7 +13,7 @@ The following are what we decided are necessary for an initial release:
 - Owner: Amit
 - Requirements: 
     - Working Icons only
-    - 👿 Display the name of the current project, maybe to the left of the current user ID
+
     - 👿 Current user is a menu, but Edit Profile item is (always?) grayed out and inactive.
     - 🔴 Patches are not restored when projects are loaded or imported.
     - 🔴 If you move off a project page, it says "**WARNING**: you are leaving the project editor. If you leave now, you can resume the current progress in Projects -> Resume Local Project, or you can stay on the current page and save." But:
@@ -133,6 +133,7 @@ IMO a script to automatically clean and update the database is necessary.
 
 # Already done 
  ## Screen Layout
+   - 👍 Display the name of the current project, maybe to the left of the current user ID
    - 👍 If you create a project without logging in, then log in, your project is deleted. That's just rude. Either
         - disable project creation unless you are logged in, OR
         - 💚 preserve project while unlogged-in user registers or logs in, then allow the project to be saved
