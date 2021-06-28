@@ -14,7 +14,7 @@ The following are what we decided are necessary for an initial release:
 - Requirements: 
     - Working Icons only
 
-    - 👿 Current user is a menu, but Edit Profile item is (always?) grayed out and inactive.
+    - 👿 Edit Profile has been created, but it is needed to update the API in order to let users change their settings
     - 🔴 Patches are not restored when projects are loaded or imported.
     - 🔴 If you move off a project page, it says "**WARNING**: you are leaving the project editor. If you leave now, you can resume the current progress in Projects -> Resume Local Project, or you can stay on the current page and save." But:
       1. You get this message even if you save. Should only get warning if there are changes.
