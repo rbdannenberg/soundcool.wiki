@@ -33,6 +33,7 @@ but here's what it looks like now:\
         - 🔴 Project:New -- does not work. Go to Projects page. Click Start New Project button. Create a Player. Select Project::New menu item. Expected: "you are leaving this page" dialog, followed by blank screen. Observed: No dialog, Player is still in the edit window.
         - 🔴 Project:New -- if you connect SignalGen to Speaker, make a sound, and select Project:New, the sound does not stop.
         - 🔴 Project:Save As -- create a new project. Create a simple patch. Project::Save As. Dialog says "Create New Project" but we are "saving as" (should not change terminology given to user). Fill in name and description. Click "Create" (but this should be "Save"). Dialog pops up: "Stay on Page" or "Leave Page" (no dialog should be given here). Click Stay on Page and bad things happen.
+    - Projects
         - 👿 Projects: Configuration. Default View determines the view no matter how it was saved.
     - Sounds
         - 👿 You can upload .aif files (same as .aiff, but different extension), but the sound will not play.
