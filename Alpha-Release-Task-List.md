@@ -16,7 +16,7 @@ The following are what we decided are necessary for an initial release:
 
     - 👿 Edit Profile has been created, but it is needed to update the API in order to let users change their settings.
     - 👿 Local project is displayed in the Recent Projects at the beginning. When there is more than 3 projects it isn't.
-    - 🔴 Patches are not restored when projects are loaded or imported.
+    - ❓ Patches are not restored when projects are loaded or imported.
     - Project Editor GUI details (for floating mode):
         - 🔴 If we cannot fix floating mode, we don't need two modes for Alpha release, but one has to be good.
         - 🔴 Floating view has only a tiny drag icon you have to use. (And the drag behavior is different in the two views: column view has the open hand icon where you can drag and anything that's not a control serves as a point you can drag; floating view must drag by the little arrows in the corner, and when you hover there you see an index finger icon instead of a hand icon.)
