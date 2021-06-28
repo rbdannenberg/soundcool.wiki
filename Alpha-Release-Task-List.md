@@ -39,7 +39,6 @@ but here's what it looks like now:\
         - 🔴 Project:New -- if you connect SignalGen to Speaker, make a sound, and select Project:New, the sound does not stop.
         - 🔴 Project:Save As -- create a new project. Create a simple patch. Project::Save As. Dialog says "Create New Project" but we are "saving as" (should not change terminology given to user). Fill in name and description. Click "Create" (but this should be "Save"). Dialog pops up: "Stay on Page" or "Leave Page" (no dialog should be given here). Click Stay on Page and bad things happen.
         - 👿 Project:Save As: If you save as in floating mode, you return to the editor in column mode.
-        - 👿 Modules are numbered sequentially, so if you create S1, S2, S3, S4, delete S1 and create a new one, it gets numbered S5 instead of reusing S1. Each class of module should pick the first available integer for each new instance.
     - Sounds
         - 👿 You can upload .aif files (same as .aiff, but different extension), but the sound will not play.
 
@@ -143,6 +142,7 @@ IMO a script to automatically clean and update the database is necessary.
    - 👍 Column view has large margins between modules.
    - 👍 Column view: columns disappear if you make the window narrower with no scroll bar to find them.
    - 👍 Icons at the top left (currently not at the top).
+   - 👍 Modules are numbered sequentially, so if you create S1, S2, S3, S4, delete S1 and create a new one, it gets numbered S5 instead of reusing S1. Each class of module should pick the first available integer for each new instance.
    - 👍 Tooltips float off screen -- especially bad for icons on the left edge of screen.
    - 👍 Many icons are for modules that are not implemented. Need to remove non-functional icons. See Alpha Release Modules for list of modules: https://github.com/rbdannenberg/soundcool/wiki/Modules-Status-Table
    - 👍 "About Us" needs work. Every name has "description" below it. Not sure what our roles should be, but let's fix it.
