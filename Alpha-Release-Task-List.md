@@ -34,7 +34,6 @@ but here's what it looks like now:\
         
         - 👿 It would be nice to have recent projects appear in the drop-down menu to allow a single selection to open a recently edited project.
         - 👿 Export patch: Instead of tabs, use 2 spaces in JSON
-        - 👿 Patches need to keep track of when changes happen so that you don't get warnings about unsaved patches if you haven't changed anything and therefore it's already saved.
         - 🔴 Project:New -- does not work. Go to Projects page. Click Start New Project button. Create a Player. Select Project::New menu item. Expected: "you are leaving this page" dialog, followed by blank screen. Observed: No dialog, Player is still in the edit window.
         - 🔴 Project:New -- if you connect SignalGen to Speaker, make a sound, and select Project:New, the sound does not stop.
         - 🔴 Project:Save As -- create a new project. Create a simple patch. Project::Save As. Dialog says "Create New Project" but we are "saving as" (should not change terminology given to user). Fill in name and description. Click "Create" (but this should be "Save"). Dialog pops up: "Stay on Page" or "Leave Page" (no dialog should be given here). Click Stay on Page and bad things happen.
@@ -143,6 +142,7 @@ IMO a script to automatically clean and update the database is necessary.
    - 👍 Column view: columns disappear if you make the window narrower with no scroll bar to find them.
    - 👍 Icons at the top left (currently not at the top).
    - 👍 Modules are numbered sequentially, so if you create S1, S2, S3, S4, delete S1 and create a new one, it gets numbered S5 instead of reusing S1. Each class of module should pick the first available integer for each new instance.
+   - 👍 Patches need to keep track of when changes happen so that you don't get warnings about unsaved patches if you haven't changed anything and therefore it's already saved.
    - 👍 Tooltips float off screen -- especially bad for icons on the left edge of screen.
    - 👍 Many icons are for modules that are not implemented. Need to remove non-functional icons. See Alpha Release Modules for list of modules: https://github.com/rbdannenberg/soundcool/wiki/Modules-Status-Table
    - 👍 "About Us" needs work. Every name has "description" below it. Not sure what our roles should be, but let's fix it.
