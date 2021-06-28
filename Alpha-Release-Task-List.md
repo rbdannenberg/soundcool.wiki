@@ -32,7 +32,6 @@ The following are what we decided are necessary for an initial release:
 but here's what it looks like now:\
 ![layout pic 2](https://www.cs.cmu.edu/~rbd/public/images-for-github-wikis/sclayout2.jpg).
         
-        - 👿 It would be nice to have recent projects appear in the drop-down menu to allow a single selection to open a recently edited project.
         - 👿 Export patch: Instead of tabs, use 2 spaces in JSON
         - 🔴 Project:New -- does not work. Go to Projects page. Click Start New Project button. Create a Player. Select Project::New menu item. Expected: "you are leaving this page" dialog, followed by blank screen. Observed: No dialog, Player is still in the edit window.
         - 🔴 Project:New -- if you connect SignalGen to Speaker, make a sound, and select Project:New, the sound does not stop.
@@ -139,6 +138,7 @@ IMO a script to automatically clean and update the database is necessary.
    - 👍 why do we have any panel at all instead of just using the main window where the icons are?
    - 👍 why can't this window be the entire browser window (except for the menu bar?) Can we make the window resize when you drag a module beyond the border? If not, let's just have a fixed sized window for Alpha, or one step better would be put a drag-able handle on the bottom of the window that you could use to make the edit area taller.
    - 👍 Column view has large margins between modules.
+   - 👍 It would be nice to have recent projects appear in the drop-down menu to allow a single selection to open a recently edited project.
    - 👍 Column view: columns disappear if you make the window narrower with no scroll bar to find them.
    - 👍 Icons at the top left (currently not at the top).
    - 👍 Modules are numbered sequentially, so if you create S1, S2, S3, S4, delete S1 and create a new one, it gets numbered S5 instead of reusing S1. Each class of module should pick the first available integer for each new instance.
