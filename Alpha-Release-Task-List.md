@@ -42,7 +42,6 @@ but here's what it looks like now:\
         - 👿 Project:Save As: If you save as in floating mode, you return to the editor in column mode.
         - 👿 Modules are numbered sequentially, so if you create S1, S2, S3, S4, delete S1 and create a new one, it gets numbered S5 instead of reusing S1. Each class of module should pick the first available integer for each new instance.
     - Sounds
-        - 👿 You cannot upload .aiff files
         - 👿 You can upload .aif files (same as .aiff, but different extension), but the sound will not play.
 
 ## OSC documentation
@@ -165,6 +164,7 @@ If checkbox is hard to implement, just replace "Floating View" with "□Column V
     - 👍 Import -- prompts to upload a .json file representation of a project and adds it to the list of projects. (Or else, remove for Alpha release) This seems to be already implemented in the 'sharing' dropdown menu.
     - 👍 Use Floating View/Use Column View -- changes the view mode to/from floating or columns. (works, but confusing labels)
   - Sounds
+    - 👍 You cannot upload .aiff files
     - 👍 Connect a player to a speaker. Hover over Speaker In button. Player dims to indicate connection. Click on Speaker In button. Connection is broken upon mouse up event. Move mouse away from Speaker In button. Player is still dim. Expected behavior: On mouse up event, connection is broken and the Player display is restored to normal (bright) look.
 
  ## OSC documentation
