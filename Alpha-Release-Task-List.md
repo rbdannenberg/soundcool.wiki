@@ -33,8 +33,6 @@ The following are what we decided are necessary for an initial release:
     - Sounds
         - 👿 You can upload .aif files (same as .aiff, but different extension), but the sound will not play.
         - 👿 You can add online sounds (YouTube for example) but the sound will not play.
-    - Modules
-        - 🔴 GranSynth does not work. Clicking the button the project collapses and it is needed to refresh
 
 ## OSC documentation
 - Owner: Amit, Roger
