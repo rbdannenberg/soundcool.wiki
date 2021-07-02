@@ -14,7 +14,7 @@ The following are what we decided are necessary for an initial release:
 - Requirements: 
     - Working Icons only
 
-    - 👿 Edit Profile has been created, but it is needed to update the API in order to let users change their settings.
+    - 🔴 Edit Profile has been created, but it is needed to update the API in order to let users change their settings.
     - 👿 Local project is displayed in the Recent Projects at the beginning. When there is more than 3 projects it isn't.
     - ❓ Patches are not restored when projects are loaded or imported.
     - Project Editor GUI details (for floating mode):
