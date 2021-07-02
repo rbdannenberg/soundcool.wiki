@@ -24,12 +24,7 @@ The following are what we decided are necessary for an initial release:
         - 🔴 Repositioning: Create a module. Create a new module to the right of the first. Delete the first. The second module repositions to the left. Expected behavior: modules do not move when you delete another module.
     - Project Editor GUI details (for column mode):
         - 🔴 If we cannot fix column mode, we don't need two modes for Alpha release, but one has to be good.
-        - 🔴 The top of columns could be aligned with the top of the window and the top of the module palette -- why the space at top? Here's my suggestion:\
-![layout pic](https://www.cs.cmu.edu/~rbd/public/images-for-github-wikis/sclayout.jpg)\
-but here's what it looks like now:\
-![layout pic 2](https://www.cs.cmu.edu/~rbd/public/images-for-github-wikis/sclayout2.jpg).
-        
-        - 👿 Export patch: Instead of tabs, use 2 spaces in JSON
+        - 🔴 The button column has been aligned but it is not still responsive, when there is less than 1245px of width the column does not adapt
         - 🔴 Project:New -- does not work. Go to Projects page. Click Start New Project button. Create a Player. Select Project::New menu item. Expected: "you are leaving this page" dialog, followed by blank screen. Observed: No dialog, Player is still in the edit window.
         - 🔴 Project:New -- if you connect SignalGen to Speaker, make a sound, and select Project:New, the sound does not stop.
         - 🔴 Project:Save As -- create a new project. Create a simple patch. Project::Save As. Dialog says "Create New Project" but we are "saving as" (should not change terminology given to user). Fill in name and description. Click "Create" (but this should be "Save"). Dialog pops up: "Stay on Page" or "Leave Page" (no dialog should be given here). Click Stay on Page and bad things happen.
@@ -137,6 +132,10 @@ IMO a script to automatically clean and update the database is necessary.
    - 👍 why do we have any panel at all instead of just using the main window where the icons are?
    - 👍 why can't this window be the entire browser window (except for the menu bar?) Can we make the window resize when you drag a module beyond the border? If not, let's just have a fixed sized window for Alpha, or one step better would be put a drag-able handle on the bottom of the window that you could use to make the edit area taller.
    - 👍 Column view has large margins between modules.
+   - 👍 The top of columns could be aligned with the top of the window and the top of the module palette -- why the space at top? Here's my suggestion:\
+![layout pic](https://www.cs.cmu.edu/~rbd/public/images-for-github-wikis/sclayout.jpg)\
+but here's what it looks like now:\
+![layout pic 2](https://www.cs.cmu.edu/~rbd/public/images-for-github-wikis/sclayout2.jpg).
    - 👍 It would be nice to have recent projects appear in the drop-down menu to allow a single selection to open a recently edited project.
    - 👍 Column view: columns disappear if you make the window narrower with no scroll bar to find them.
    - 👍 Icons at the top left (currently not at the top).
@@ -154,6 +153,7 @@ IMO a script to automatically clean and update the database is necessary.
    - 👍 Project Menu: Change "Floating view: On" to "Column View"; change "Floating View: Off" to "Floating View" (OK, thanks for implementing what I asked for, but it still seems wrong. I think we need something like "[ ] Column View" with a clear checkbox that is checked when in column view. If checkbox is hard to implement, just replace "Floating View" with "□Column View" and replace "Column View" with "✔Column View" (Maybe you can find better characters -- I was looking for just an empty box and a matching box with an X or check.)
 If checkbox is hard to implement, just replace "Floating View" with "□Column View" and replace "Column View" with "✔Column View" (Maybe you can find better characters -- I was looking for just an empty box and a matching box with an X or check.) [consider X and ✔ to be equivalent -- right now you can switch from X to ✔ but that's very confusing and non-standard]
    - 👍 Why is Soundcool icon not on the far left?
+   - 👍 Export patch: Instead of tabs, use 2 spaces in JSON
    - 👍 When I put speaker at the top of column, gransynth below it, and connect gransynth to speaker, they swapped places(!)
    - 👍 I got two tooltips for the same icon to appear at the same time in different font sizes. Might be related to changing from column mode to floating view and back.
 
