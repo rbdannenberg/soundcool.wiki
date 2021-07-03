@@ -18,8 +18,6 @@ The following are what we decided are necessary for an initial release:
     - ❓ Patches are not restored when projects are loaded or imported.
     - Project Editor GUI details (for floating mode):
         - 🔴 If we cannot fix floating mode, we don't need two modes for Alpha release, but one has to be good.
-        - 🔴 Floating view has only a tiny drag icon you have to use. (And the drag behavior is different in the two views: column view has the open hand icon where you can drag and anything that's not a control serves as a point you can drag; floating view must drag by the little arrows in the corner, and when you hover there you see an index finger icon instead of a hand icon.)
-        - 🔴 Floating view editing region has strange behavior and a visible border. Maximum width should expand to width allowed by window. Region has big right margin (try dragging something to the far right.) Nested scroll bars are strange.
         - 🔴 Repositioning: Create a module. Create a new module to the right of the first. Delete the first. The second module repositions to the left. Expected behavior: modules do not move when you delete another module.
     - Project Editor GUI details (for column mode):
         - 🔴 If we cannot fix column mode, we don't need two modes for Alpha release, but one has to be good.
@@ -166,6 +164,9 @@ If checkbox is hard to implement, just replace "Floating View" with "□Column V
     - 👍 Export -- allows user to download a .json representation of the project. This can be imported using the Import menu item.
     - 👍 Import -- prompts to upload a .json file representation of a project and adds it to the list of projects. (Or else, remove for Alpha release) This seems to be already implemented in the 'sharing' dropdown menu.
     - 👍 Use Floating View/Use Column View -- changes the view mode to/from floating or columns. (works, but confusing labels)
+  - Project Editor GUI details (for floating mode):
+    - 👍 Floating view editing region has strange behavior and a visible border. Maximum width should expand to width allowed by window. Region has big right margin (try dragging something to the far right.) Nested scroll bars are strange.
+    - 👍 Floating view has only a tiny drag icon you have to use. (And the drag behavior is different in the two views: column view has the open hand icon where you can drag and anything that's not a control serves as a point you can drag; floating view must drag by the little arrows in the corner, and when you hover there you see an index finger icon instead of a hand icon.)
   - Sounds
     - 👍 You cannot upload .aiff files
     - 👍 Connect a player to a speaker. Hover over Speaker In button. Player dims to indicate connection. Click on Speaker In button. Connection is broken upon mouse up event. Move mouse away from Speaker In button. Player is still dim. Expected behavior: On mouse up event, connection is broken and the Player display is restored to normal (bright) look.
