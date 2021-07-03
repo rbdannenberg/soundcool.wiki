@@ -14,7 +14,6 @@ The following are what we decided are necessary for an initial release:
 - Requirements: 
     - Working Icons only
 
-    - 🔴 Edit Profile has been created, but it is needed to update the API in order to let users change their settings.
     - 👿 Local project is displayed in the Recent Projects at the beginning. When there is more than 3 projects it isn't.
     - ❓ Patches are not restored when projects are loaded or imported.
     - Project Editor GUI details (for floating mode):
@@ -123,6 +122,7 @@ IMO a script to automatically clean and update the database is necessary.
 # Already done 
  ## Screen Layout
    - 👍 Display the name of the current project, maybe to the left of the current user ID
+   - 👍 Edit Profile has been created, but it is needed to update the API in order to let users change their settings.
    - 👍 If you create a project without logging in, then log in, your project is deleted. That's just rude. Either
         - disable project creation unless you are logged in, OR
         - 💚 preserve project while unlogged-in user registers or logs in, then allow the project to be saved
