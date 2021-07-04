@@ -19,16 +19,10 @@ The following are what we decided are necessary for an initial release:
     - Project Editor GUI details (for floating mode):
         - 🔴 If we cannot fix floating mode, we don't need two modes for Alpha release, but one has to be good.
         - 🔴 Repositioning: Create a module. Create a new module to the right of the first. Delete the first. The second module repositions to the left. Expected behavior: modules do not move when you delete another module.
-    - Project Editor GUI details (for column mode):
-        - 🔴 If we cannot fix column mode, we don't need two modes for Alpha release, but one has to be good.
-        - 🔴 The button column has been aligned but it is not still responsive, when there is less than 1245px of width the column does not adapt
-        - 🔴 Project:New -- does not work. Go to Projects page. Click Start New Project button. Create a Player. Select Project::New menu item. Expected: "you are leaving this page" dialog, followed by blank screen. Observed: No dialog, Player is still in the edit window.
-        - 🔴 Project:New -- if you connect SignalGen to Speaker, make a sound, and select Project:New, the sound does not stop.
-        - 🔴 Project:Save As -- create a new project. Create a simple patch. Project::Save As. Dialog says "Create New Project" but we are "saving as" (should not change terminology given to user). Fill in name and description. Click "Create" (but this should be "Save"). Dialog pops up: "Stay on Page" or "Leave Page" (no dialog should be given here). Click Stay on Page and bad things happen.
     - Projects
         - 👿 Projects: Configuration. Default View determines the view no matter how it was saved.
     - Sounds
-        - 👿 You can upload .aif files (same as .aiff, but different extension), but the sound will not play.
+        - 👿 You cannot download the sounds from the sound page. The download need to add the extension to be readable
         - 👿 You can add online sounds (YouTube for example) but the sound will not play.
     - Modules
         - 🔴 GranSynth. When clicking the page collapses. It does not work sometimes, maybe not now and maybe in an hour it does.
@@ -156,7 +150,11 @@ If checkbox is hard to implement, just replace "Floating View" with "□Column V
    - 👍 Export patch: Instead of tabs, use 2 spaces in JSON
    - 👍 When I put speaker at the top of column, gransynth below it, and connect gransynth to speaker, they swapped places(!)
    - 👍 I got two tooltips for the same icon to appear at the same time in different font sizes. Might be related to changing from column mode to floating view and back.
-
+  - Project Editor GUI details (for column mode):
+   - 👍 The button column has been aligned but it is not still responsive, when there is less than 1245px of width the column does not adapt
+   - 👍 Project:New -- does not work. Go to Projects page. Click Start New Project button. Create a Player. Select Project::New menu item. Expected: "you are leaving this page" dialog, followed by blank screen. Observed: No dialog, Player is still in the edit window.
+   - 👍 Project:New -- if you connect SignalGen to Speaker, make a sound, and select Project:New, the sound does not stop.
+   - 👍 Project:Save As -- create a new project. Create a simple patch. Project::Save As. Dialog says "Create New Project" but we are "saving as" (should not change terminology given to user). Fill in name and description. Click "Create" (but this should be "Save"). Dialog pops up: "Stay on Page" or "Leave Page" (no dialog should be given here). Click Stay on Page and bad things happen.
   - Project Menu Requirements:
   - Projects tab should open a drop-down menu:
     - 👍 New -- creates an empty editor window
