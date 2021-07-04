@@ -23,7 +23,7 @@ The following are what we decided are necessary for an initial release:
         - 👿 Projects: Configuration. Default View determines the view no matter how it was saved.
     - Sounds
         - 👿 You cannot download the sounds from the sound page. The download need to add the extension to be readable
-        - 👿 You can add online sounds (YouTube for example) but the sound will not play.
+        - 👿 There is a problem if you try to go ahead some seconds in a sound
     - Modules
         - 🔴 GranSynth. When clicking the page collapses. It does not work sometimes, maybe not now and maybe in an hour it does.
 
