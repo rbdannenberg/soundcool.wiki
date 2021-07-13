@@ -25,7 +25,7 @@ The following are what we decided are necessary for an initial release:
         - 👿 You cannot download the sounds from the sound page. The download need to add the extension to be readable
         - 👿 There is a problem if you try to go ahead some seconds in a sound
     - Modules
-        - 🔴 GranSynth. When clicking the page collapses. It does not work sometimes, maybe not now and maybe in an hour it does.
+        - 🔴 GranSynth. When clicking the page collapses. It does not work sometimes, maybe not now and maybe in an hour it does. [Kristin: Cause: GranSynth has a large webaudio object, and there is a functionality that stringify all data on the page and save to Local Storage -> Local Storage can't hold all data when GranSynth joins so the page collapse. I currently disable the Local Storage functionality and we'll see solutions later]
 
 ## OSC documentation
 - Owner: Amit, Roger
