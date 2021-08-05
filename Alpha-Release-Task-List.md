@@ -1,3 +1,21 @@
+# Immediate Goals
+
+## Leaving the Project Editor (👿)
+When you go from the Project Editor to another page, and there are edits, you get a dialog to "Stay on Page" or "Leave". Instead, the dialog should say "Save and Leave", "Stay on Page" and "Lose Changes".
+
+## Positions Not Restored (🔴)
+Module positions are not restored when you save and return to a project.
+
+## Granular Synth and Transposer (🔴)
+Until we get something that really works, remove the icons and code for Granular Synth and Transposer. (Comment the code so we can return to it later.)
+
+
+***
+
+***
+
+The rest of this page is a bit out-of-date. Another item to do is organizing and updating this list!
+
 The following are what we decided are necessary for an initial release:
 
 **Key**:
