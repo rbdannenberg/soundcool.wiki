@@ -1,9 +1,27 @@
 # Immediate Goals
 
-## Leaving the Project Editor (👿)
-When you go from the Project Editor to another page, and there are edits, you get a dialog to "Stay on Page" or "Leave". Instead, the dialog should say "Save and Leave", "Stay on Page" and "Lose Changes".
+## Project State (👿)
 
-## Positions Not Restored (🔴)
+Project Editor, as implemented in React, loses state when you leave the page, and there are many reasons to leave the page while editing, e.g. consulting another project or uploading a sound. Currently, you are prompted to save the project, but this is disruptive and even confusing.
+
+I propose implementing a new model: A user should *always* have an open, working, editable project. The user can leave the project editor at any time and return to it at any time without losing edits.
+
+(I think this is the model we are trying to support, but we currently expose too many mechanisms. If you leave the project page, you have to explicitly "save" the project to "local project" and then restore "local project" to get back to work. Thus, we know what the user wants, but instead of just doing it, we make the user jump through hoops to get there.)
+
+To support this model:
+* make a "hidden" local project that can be stored in the database. The name should be not be normally usable, e.g. we could call it "\_local" and prevent users from creating new names that begin with "\_".
+* \_local should have a *project name*, which may be "\_unnamed" (see why below).
+* whenever you leave the project page, save the current state to \_local.
+* whenever you enter the project page, restore the current state from \_local.
+* when you "save", store the current state to the name given by the *project name*. If *project name* is \_unnamed, then run "save as" instead.
+* when you "save as", set the *project name* to the name entered by the user, so future saves go to the last project name you saved to.
+* never prompt the user to save when you leave the project page -- it's too disruptive and there's no need because nothing will be lost.
+* we need a "restore" operation that reloads from *project name* so the user can undo any edits to \_local.
+* various other operations may warn the user about differences between \_local and the version stored in *project name*. E.g. if the user attempts to make a performance or share a project they have just edited but not saved, a warning should be given.
+* In particular, loading a named project when "\_local" has unsaved changes should prompt to optionally save changes (which runs "save" operation) or "save changes to" (when *project name* is \_unnamed; runs "save as" to request a name). Alternatively, the user can select an option that says "do not save changes" (if named) or "do not save project" (if unnamed).
+* "\_local" does not appear in the list of projects. It's a hidden piece of implementation, but not part of the model seen by the user.
+
+## Positions Not Restored (👍)
 Module positions are not restored when you save and return to a project.
 
 ## Granular Synth and Transposer (🔴)
