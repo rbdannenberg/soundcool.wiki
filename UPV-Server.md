@@ -23,3 +23,12 @@ In any case, if it goes down and it gets hard to figure out the issue. One can s
 
 This is a quick doc but should give somewhat the idea of what is going on and what should we do if anything goes wrong.
 
+## Notes on Changes and Maintenance
+
+RBD backed up all of httpdocs in home to httpdocs-14oct2022.zip in home. After attempting to install changes, which made the site stop functioning (no logins or new accounts), I restored everything from here, and the site started working again, so let's keep this backup in case we get in trouble again.
+
+RBD backed up httpdocs/public to backend-public-backup-14oct2022.zip
+
+RBD copied a local (macOS) version of src/backend/public via backend-public.zip to httpdocs/public, and the new personal data and privacy changes appear to be installed and working.
+
+RBD My guess is that overwriting the soundcool.db from my local installation was a bad idea. I don't know how/if we can change the real backend code, because these recent changes are only to the front-end, which seem to be compiled into backend/public/src/build/bundle.{css,js} (and maybe other files in backend/public/).
