@@ -2,7 +2,11 @@
 
 URL: [https://soundcool.webs.upv.es/](https://soundcool.webs.upv.es/)
 
-## From Amit:
+## Automated Installation/Updates
+
+The button labeled "Pull Updates" should appear below "Node.js App" on the [Websites & Domains page](https://soundcool.webs.upv.es:8443/) but it seems to have been removed (Oct 14, 2022) and hasn't been working.
+
+### From Amit:
 
 So the "Pull Updates" checks, if there are any changes on the Github repository, pulls them to the UPV server. Once the changes are fetched, it triggers the [pleask_deployment.sh](https://github.com/rbdannenberg/soundcool/blob/master/plesk_deployment.sh) script currently placed at the root of the Github repository.
 It completed the setup in the following manner
